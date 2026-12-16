@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
     <title>Compétences — Quentin Vieillame</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    </head>
+<body class="site page-competences">
 <nav class="nav">
   <a href="index.html" class="nav-brand">Quentin <span>Vieillame</span></a>
   <ul class="nav-links" id="navLinks"><li><a href="index.html">Accueil</a></li><li><a href="cv.html">CV</a></li><li><a href="competences.html" class="active">Compétences</a></li><li><a href="stage.html">Stage</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="mentions.html">Mentions légales</a></li></ul>
@@ -29,7 +29,7 @@
   <button type="button" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">Tout replier</button>
   <button type="button" onclick="window.print()">Imprimer ou exporter en PDF</button>
 </div>
-<p class="note"><strong>Partie réflexive, niveau d'analyse analytique et réflexif (attendu en BUT2), approfondi en troisième année.</strong> Pour chaque apprentissage critique, je présente ce que j'ai fait, pourquoi, comment, mes difficultés et la façon dont je les ai résolues, une analyse de ce qui a fonctionné ou non (avec mes erreurs), mes choix, ce que j'ai appris, ce que je ferais autrement et ma progression. Les ressources sont classées par type :
+<p class="note"><strong>Partie réflexive, niveau BUT3 : critique et professionnel.</strong> J'y prends du recul, compare des méthodes, identifie les limites de mes solutions et montre comment je les transposerais en entreprise. Les apprentissages critiques de BUT2 sont conservés pour montrer ma progression ; les AC des semestres 5 et 6 y sont ajoutés (niveau 3 pour Administrer, Connecter et Programmer, niveau 2 du parcours Cybersécurité pour Sécuriser et Surveiller). Pour chaque AC : je présente ce que j'ai fait, pourquoi, comment, mes difficultés et la façon dont je les ai résolues, une analyse (ce qui a fonctionné ou non, mes erreurs, mes choix, ou, pour les AC de BUT3, l'analyse critique), ce que j'ai appris, ce que je ferais autrement et ma progression. Les ressources sont classées par type :
 <span class="legend"><span class="rk rk-d">Documentation</span><span class="rk rk-v">Vidéo</span><span class="rk rk-l">Livre</span><span class="rk rk-f">Forum</span><span class="rk rk-o">Outil</span></span>
 Les liens « recherche ciblée » ouvrent les résultats d'une requête sur la chaîne indiquée. Les schémas signalés comme explicatifs sont réalisés pour ce portfolio pour illustrer une méthode ; les captures de rapports sont issues de mes rendus.</p>
 
@@ -40,6 +40,7 @@ Les liens « recherche ciblée » ouvrent les résultats d'une requête sur la c
     <summary class="accordion-title">Surveiller</summary>
     <div class="accordion-content">
 
+        <h3 class="niveau">Niveau 1 : Prendre en main les outils de surveillance et de test du système d'information (BUT2)</h3>
         <!-- AC25.01Cyber -->
         <details class="accordion-subitem">
             <summary class="accordion-subtitle">
@@ -314,7 +315,7 @@ whoami
                 <p><strong>Preuves issues du projet</strong></p>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaîne d'attaque en six étapes" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="20" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="120.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">1. Reconnaissance</text><text x="120.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">nmap -all</text><line x1="220" y1="48" x2="255" y2="48" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="255" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="355.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">2. Information HTTP</text><text x="355.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">credentials dans la page</text><line x1="455" y1="48" x2="490" y2="48" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="490" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="590.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">3. Décodage</text><text x="590.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">base64 -d (couches)</text><rect x="20" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="120.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">4. Port knocking</text><text x="120.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">nmap -r</text><line x1="220" y1="138" x2="255" y2="138" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="255" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="355.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">5. Accès SSH</text><text x="355.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">puis sudo -l</text><line x1="455" y1="138" x2="490" y2="138" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="490" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="590.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">6. Escalade</text><text x="590.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">vim :!bin/sh, flag</text><path d="M 555 76 L 555 93 L 120 93 L 120 108" fill="none" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="360" y="192" text-anchor="middle" font-size="11.5" fill="#44546f">Chaîne suivie pendant la SAÉ 3.Cyber.04 sur la machine cible 10.16.20.187, de la reconnaissance au flag</text></svg>
+                    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaîne d'attaque en six étapes" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="20" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="120.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">1. Reconnaissance</text><text x="120.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">nmap -all</text><line x1="220" y1="48" x2="255" y2="48" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="255" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="355.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">2. Information HTTP</text><text x="355.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">credentials dans la page</text><line x1="455" y1="48" x2="490" y2="48" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="490" y="20" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="590.0" y="44.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">3. Décodage</text><text x="590.0" y="62.0" text-anchor="middle" font-size="11.5" fill="#44546f">base64 -d (couches)</text><rect x="20" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="120.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">4. Port knocking</text><text x="120.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">nmap -r</text><line x1="220" y1="138" x2="255" y2="138" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="255" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="355.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">5. Accès SSH</text><text x="355.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">puis sudo -l</text><line x1="455" y1="138" x2="490" y2="138" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="490" y="110" width="200" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="590.0" y="134.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">6. Escalade</text><text x="590.0" y="152.0" text-anchor="middle" font-size="11.5" fill="#44546f">vim :!bin/sh, flag</text><path d="M 555 76 L 555 93 L 120 93 L 120 108" fill="none" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="360" y="192" text-anchor="middle" font-size="11.5" fill="#44546f">Chaîne suivie pendant la SAÉ 3.Cyber.04 sur la machine cible 10.16.20.187, de la reconnaissance au flag</text></svg>
                     <figcaption>Chaîne d'attaque en six étapes de la SAÉ 3.Cyber.04. Schéma explicatif réalisé pour ce portfolio, à partir de ma session de pentesting.</figcaption>
                 </figure>
                 <div class="prolong"><p class="plabel">Prolongement en cours : maquette SIEM et scénario d'attaque</p><p>Je poursuis ces apprentissages dans un TP de supervision de sécurité : une maquette composée d'un SIEM (Wazuh), d'une VM Ubuntu, d'une VM Windows et d'un pare-feu (pfSense), supervisés depuis le SIEM. Une attaque est menée depuis Kali sur un service vulnérable, puis documentée dans un write-up reproductible avec les preuves de détection ; Suricata peut enrichir la détection. L'ensemble tourne dans Proxmox installé en machine virtuelle sous VMware. Cette section sera complétée avec les captures et les résultats une fois le TP terminé.</p><ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/" target="_blank" rel="noopener">Wazuh – documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.netgate.com/pfsense/en/latest/" target="_blank" rel="noopener">pfSense – documentation officielle (Netgate)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.suricata.io/" target="_blank" rel="noopener">Suricata – documentation officielle</a></li></ul></div>
@@ -347,6 +348,148 @@ whoami
             </div>
         </details>
 
+    
+        <h3 class="niveau niveau-new">Niveau 2 : Mettre en œuvre le système de surveillance d'incidents de sécurité (UE 5.Cyber.2 et 6.Cyber.2)</h3>
+
+        <!-- AC35.01Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC35.01Cyber | Surveiller l'activité du système d'information
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img schema"><svg viewBox="0 0 720 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture de la maquette SIEM"><defs><marker id="ah3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="20" y="30" width="170" height="76" rx="6" fill="#eef8f0" stroke="#3a8f4f" stroke-width="1.4"/><text x="105.0" y="65.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">SIEM Wazuh</text><text x="105.0" y="82.0" text-anchor="middle" font-size="10.5" fill="#44546f">indexer, manager, dashboard</text><rect x="290" y="10" width="190" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="385.0" y="42.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Cible Ubuntu</text><text x="385.0" y="59.0" text-anchor="middle" font-size="10.5" fill="#44546f">agent Wazuh + Suricata</text><rect x="290" y="105" width="190" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="385.0" y="137.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Cible Windows</text><text x="385.0" y="154.0" text-anchor="middle" font-size="10.5" fill="#44546f">agent Wazuh + Sysmon</text><line x1="290" y1="45" x2="192" y2="62" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><line x1="290" y1="140" x2="192" y2="85" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><rect x="540" y="60" width="150" height="60" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="1.4"/><text x="615.0" y="87.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Kali</text><text x="615.0" y="104.0" text-anchor="middle" font-size="10.5" fill="#44546f">attaque (à préparer)</text><line x1="540" y1="80" x2="482" y2="48" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ah3)"/><line x1="540" y1="105" x2="482" y2="140" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ah3)"/><text x="105" y="140" text-anchor="middle" font-size="10.5" fill="#44546f">récepteur syslog 514/udp</text><text x="360" y="205" text-anchor="middle" font-size="11" fill="#44546f">Les agents envoient les journaux au manager ; l'attaque doit produire des alertes visibles dans le tableau de bord</text></svg><figcaption>Architecture de la maquette SIEM. Schéma explicatif réalisé pour ce portfolio.</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai mis en place une surveillance à deux niveaux : la supervision de disponibilité avec Zabbix (serveur Windows, serveur web Ubuntu, switch Cisco 2960 en SNMP, base PostgreSQL) et la supervision de sécurité avec Wazuh (agents Ubuntu et Windows, récepteur syslog en UDP 514, journal Suricata). J'ai aussi analysé un journal d'accès web pour y retrouver une attaque Shellshock.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Surveiller la disponibilité et la sécurité sont deux besoins différents : le premier voit qu'un service tombe, le second voit qu'on l'attaque.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Agents installés sur les cibles, collecte syslog, règles de détection, tableaux de bord ; lecture de journaux avec filtres sur les URL, user-agents et codes de réponse.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/" target="_blank" rel="noopener">Wazuh : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.zabbix.com/documentation/current/" target="_blank" rel="noopener">Zabbix : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2014-6271" target="_blank" rel="noopener">CVE-2014-6271 (Shellshock) : base NVD</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Trier le bruit : beaucoup d'événements ne sont pas des incidents et certains incidents sont noyés dans le volume.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Création de règles locales ciblées et filtrage par niveau de gravité.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=wazuh+siem+tutoriel" target="_blank" rel="noopener">Vidéos sur Wazuh (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.appliednsm.com/" target="_blank" rel="noopener">Applied Network Security Monitoring (Chris Sanders)</a></li><li><span class="rk rk-f">Forum</span><a href="https://wazuh.com/community/" target="_blank" rel="noopener">Communauté Wazuh</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Supervision d'infrastructure (Zabbix, Nagios) ou SIEM (Wazuh) : les deux sont complémentaires, avec des outils différents pour des questions différentes.</p>
+                    <p><strong>Limites de la solution :</strong> Ma surveillance n'est pas centralisée entre les deux outils et je n'ai pas défini de seuils d'alerte validés par un exploitant.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je définirais des cas d'usage de détection priorisés, avec un responsable de traitement des alertes.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Une alerte utile a un propriétaire, une gravité et une action associée.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je relierais les alertes de Zabbix et de Wazuh vers un même canal de notification.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la lecture d'un journal à la mise en place d'une chaîne de surveillance.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC35.02Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC35.02Cyber | Appliquer une méthodologie de tests de pénétration
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Travail engagé au semestre 5, à compléter au semestre 6 (stage à partir du 22 février 2027, SAÉ 6.Cyber.01).</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Au semestre 3, j'ai mené une session complète de test d'intrusion (reconnaissance, exploitation, élévation de privilèges, récupération du flag). Au semestre 5, je prépare le scénario d'attaque depuis Kali sur un service vulnérable de ma maquette SIEM, avec un write-up reproductible et les preuves de détection côté Wazuh et Suricata.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Attaquer ma propre maquette permet de vérifier que la détection fonctionne : un test d'intrusion sert à mesurer ce que la défense voit.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Méthodologie en étapes (PTES), outils standard de Kali, journal des commandes, corrélation avec les alertes du SIEM.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="http://www.pentest-standard.org/index.php/Main_Page" target="_blank" rel="noopener">PTES : standard d'exécution d'un test d'intrusion</a></li><li><span class="rk rk-d">Documentation</span><a href="https://attack.mitre.org/" target="_blank" rel="noopener">MITRE ATT&amp;CK</a></li><li><span class="rk rk-d">Documentation</span><a href="https://nmap.org/book/man.html" target="_blank" rel="noopener">Documentation Nmap</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Au semestre 3, je n'avais pas tenu de carnet de bord, ce qui avait compliqué le rapport.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Pour le scénario du semestre 5, je consigne chaque commande et chaque alerte attendue avant de lancer l'attaque.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@ippsec/search?query=privilege" target="_blank" rel="noopener">Vidéos IppSec (recherche ciblée)</a></li><li><span class="rk rk-l">Livre</span><a href="https://nostarch.com/pentesting" target="_blank" rel="noopener">Penetration Testing (Georgia Weidman)</a></li><li><span class="rk rk-o">Outil</span><a href="https://tryhackme.com/" target="_blank" rel="noopener">TryHackMe</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Test en boîte noire ou avec connaissance de l'infrastructure : le second est plus rapide et couvre plus de vulnérabilités.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas encore conduit un test sur un périmètre réel avec règles d'engagement signées.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, un test se prépare avec une lettre d'autorisation, un périmètre, un calendrier et un rapport de recommandations priorisées.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un test d'intrusion se justifie par ses recommandations, pas par l'exploit.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'associerais chaque attaque à une technique MITRE ATT&amp;CK et à la règle de détection correspondante.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la recherche d'un flag à la preuve de détection corrélée.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Exécution du scénario Kali et write-up final.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC35.03Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC35.03Cyber | Réagir face à un incident de sécurité
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Travail engagé au semestre 5, à compléter au semestre 6 (stage à partir du 22 février 2027, SAÉ 6.Cyber.01).</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai analysé un journal d'accès web et identifié une attaque Shellshock en retrouvant la requête malveillante dans les en-têtes. J'ai préparé des règles de détection (user-agent malveillant, scan SYN) et construit une console personnelle de réponse à incident avec une checklist inspirée du guide NIST.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Réagir demande une démarche : détecter, qualifier, contenir, éradiquer, restaurer, puis tirer les leçons.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Lecture des journaux, qualification de l'attaque, rapprochement avec une vulnérabilité connue (CVE), cycle de réponse du NIST.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final" target="_blank" rel="noopener">NIST SP 800-61 : guide de gestion des incidents</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener">CERT-FR : gestion de crise cyber</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.sans.org/" target="_blank" rel="noopener">SANS : modèle de réponse à incident</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Distinguer un scan banal d'une tentative d'exploitation réelle à partir d'une seule ligne de journal.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Corrélation de plusieurs lignes (source, chronologie, charge utile) avant de qualifier.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=incident+response+process+NIST+explained" target="_blank" rel="noopener">Vidéos sur la réponse à incident (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.mhprofessional.com/" target="_blank" rel="noopener">Incident Response &amp; Computer Forensics (Luttgens et coll.)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/blueteamsec/" target="_blank" rel="noopener">Communauté r/blueteamsec</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Réponse improvisée ou procédure écrite : une procédure testée évite les décisions de panique.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas encore géré un incident en conditions réelles ni tenu de main courante d'incident.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je rédigerais une fiche réflexe par type d'incident, avec les contacts et les décisions d'escalade.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Les premières minutes d'un incident se gagnent avec une procédure préparée.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je ferais un exercice de simulation chronométré avec une main courante.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De l'analyse d'un journal à la structuration d'une réponse.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>SAÉ 6.Cyber.01 « Réagir face à une cyber-attaque » et ressource Réponse à incident (semestre 6).</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC35.04Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC35.04Cyber | Administrer les outils de surveillance du système d'information
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img"><img src="images/zabbix.jpg" alt="Graphiques Zabbix" loading="lazy"><figcaption>Graphiques de métrologie Zabbix (charge système et processeur) après activation de l'agent actif (stage).</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai administré Wazuh (comptes et mots de passe de l'API, récepteur syslog, retraits d'agents, sauvegarde des configurations, gel des versions), Zabbix (serveur sur Ubuntu avec PostgreSQL, hôtes, modèles, agents passifs et actifs) et étudié Nagios (agents NRPE et NSClient++, plugin SNMP).</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un outil de surveillance mal administré produit de fausses alertes ou n'en produit plus : son administration fait partie de la sécurité.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Installation reproductible, modèles de supervision, droits restreints, sauvegarde et documentation de la configuration.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.zabbix.com/documentation/current/" target="_blank" rel="noopener">Zabbix : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.nagios.org/documentation/" target="_blank" rel="noopener">Nagios : documentation</a></li><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/user-manual/api/index.html" target="_blank" rel="noopener">Wazuh : gestion des utilisateurs et de l'API</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Les dépendances entre composants (base, serveur, interface) et les versions compatibles.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Alignement des versions et vérifications de santé après chaque changement.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=zabbix+tutoriel+supervision+snmp" target="_blank" rel="noopener">Vidéos Zabbix (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.packtpub.com/" target="_blank" rel="noopener">Zabbix 7 IT Infrastructure Monitoring Cookbook (Nathan Liefting)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.zabbix.com/forum/" target="_blank" rel="noopener">Forum Zabbix</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Zabbix ou Nagios : Zabbix intègre découverte et graphiques, Nagios est plus modulaire mais demande plus d'assemblage.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas tenu d'astreinte ni validé les seuils avec des exploitants.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je décrirais qui reçoit l'alerte, à quelle heure et avec quelle consigne, et je testerais le canal de notification.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Superviser, c'est aussi superviser l'outil de supervision.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'ajouterais une supervision de l'outil lui-même (espace disque, version, certificats).</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De l'installation d'un outil à son administration dans la durée.</p>
+                </div>
+            </div>
+        </details>
     </div>
 </details>
 
@@ -357,6 +500,7 @@ whoami
     <summary class="accordion-title">Sécuriser</summary>
     <div class="accordion-content">
 
+        <h3 class="niveau">Niveau 1 : Sensibiliser aux vulnérabilités d'un système d'information et aux remédiations possibles (BUT2)</h3>
         <!-- AC24.01Cyber -->
         <details class="accordion-subitem">
             <summary class="accordion-subtitle">
@@ -1086,6 +1230,148 @@ Files: .txt, .pdf
             </div>
         </details>
 
+    
+        <h3 class="niveau niveau-new">Niveau 2 : Mettre en œuvre un système d'information sécurisé pour une petite structure (UE 5.Cyber.1 et 6.Cyber.1)</h3>
+
+        <!-- AC34.01Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC34.01Cyber | Participer activement à une analyse de risque pour définir une politique de sécurité pour une petite structure
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Peu de preuves à ce jour : cet apprentissage sera développé au semestre 6. J'indique ce qui est déjà acquis et ce que je prévois.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Au semestre 4, j'ai évalué mon infrastructure à l'aide de la checklist ANSSI (85 % de mesures retenues, avec justification des mesures exclues). Au semestre 5, la ressource Normes, standards et analyse de risques prépare cet apprentissage ; je l'appliquerai à la SAÉ 5.Cyber.03.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une politique de sécurité se justifie par les risques : on protège d'abord ce qui a le plus de valeur et de menace.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Référentiel ANSSI, classement des mesures en retenues, exclues et non applicables, justification de chaque exclusion.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/ebios-risk-manager-le-guide/" target="_blank" rel="noopener">ANSSI : EBIOS Risk Manager, le guide</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/guide-dhygiene-informatique/" target="_blank" rel="noopener">ANSSI : Guide d'hygiène informatique</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.iso.org/standard/80585.html" target="_blank" rel="noopener">ISO/IEC 27005 : gestion des risques (présentation)</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Évaluer la gravité et la vraisemblance d'un risque sans données chiffrées.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Échelles qualitatives communes à l'équipe et exemples de scénarios.</p>
+                    <ul class="res"><li><span class="rk rk-o">Outil</span><a href="https://secnumacademie.gouv.fr/" target="_blank" rel="noopener">SecNumacadémie (ANSSI)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=EBIOS+risk+manager+explication" target="_blank" rel="noopener">Vidéos sur EBIOS RM (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.afnor.org/" target="_blank" rel="noopener">Gestion des risques en sécurité de l'information (Gilles Trouessin)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Méthode EBIOS Risk Manager ou checklist : la checklist est rapide, la méthode de risque relie les mesures aux scénarios d'attaque.</p>
+                    <p><strong>Limites de la solution :</strong> Ma checklist évalue la conformité, pas le risque réel ; je n'ai pas encore conduit une analyse complète.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une petite structure, je ferais un atelier court avec les métiers pour lister les biens essentiels et les scénarios les plus plausibles.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>La conformité n'est pas la sécurité : un référentiel appliqué sans analyse peut passer à côté du risque réel.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je commencerais par un inventaire des biens à protéger avant d'appliquer la checklist.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du suivi d'une liste de mesures à la justification par le risque.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Analyse de risque appliquée à la SAÉ 5.Cyber.03 et au stage de troisième année.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC34.02Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC34.02Cyber | Mettre en œuvre des outils avancés de sécurisation d'une infrastructure du réseau
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img"><img src="images/regles.jpg" alt="Règles de filtrage Stormshield" loading="lazy"><figcaption>Règles de filtrage du Stormshield pendant le stage : politique « tout bloquer sauf le nécessaire ».</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai mis en œuvre le pare-feu OPNsense du Cyber-Lab (isolation des TP, règles de passage), le pare-feu pfSense du portail captif avec authentification RADIUS, et configuré pendant mon stage un Stormshield SN210 (zones, NAT, 12 règles de filtrage, relais DHCP). J'ai ajouté la détection d'intrusion Suricata avec des règles locales (user-agent malveillant, scan SYN).</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un pare-feu filtre, mais seul un ensemble pare-feu, détection d'intrusion et journalisation permet de repérer une attaque qui respecte les règles.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Politique « tout bloquer sauf le nécessaire » avec règle finale de refus, zones et VLAN, règles locales Suricata via suricata-update, envoi du journal eve.json vers le SIEM.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://docs.opnsense.org/" target="_blank" rel="noopener">OPNsense : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.suricata.io/" target="_blank" rel="noopener">Suricata : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://documentation.stormshield.com/SNS/v4/fr/Content/Home.htm" target="_blank" rel="noopener">Stormshield : documentation SNS v4</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Des règles trop strictes bloquaient des flux légitimes ; l'écriture de règles de détection exige de comprendre le trafic normal.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Règles ajoutées une à une avec test, lecture des journaux de blocage pour trouver le flux manquant.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://suricata-update.readthedocs.io/" target="_blank" rel="noopener">suricata-update : règles locales</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=suricata+règles+locales+tutoriel" target="_blank" rel="noopener">Vidéos Suricata et détection d'intrusion (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://nostarch.com/nsm" target="_blank" rel="noopener">The Practice of Network Security Monitoring (Richard Bejtlich)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Pare-feu à états ou de nouvelle génération (Stormshield) : le second inspecte les applications, au prix de la complexité et des licences ; OPNsense et pfSense offrent un bon compromis.</p>
+                    <p><strong>Limites de la solution :</strong> Mes règles Suricata sont rudimentaires et peuvent produire des faux positifs ou être contournées par un attaquant qui les connaît.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Dans une petite structure, un seul équipement open source bien supervisé suffit s'il est maintenu à jour et si ses journaux sont lus.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un outil de sécurité n'a de valeur que s'il est configuré, supervisé et ajusté.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je testerais mes règles de détection avec un jeu d'attaques connu pour mesurer les faux négatifs.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du filtrage par listes d'accès au semestre 3 à la combinaison filtrage, détection et journalisation.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC34.03Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC34.03Cyber | Sécuriser les systèmes d'exploitation
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai déployé des agents Wazuh sur une cible Ubuntu et une cible Windows, avec Sysmon et la configuration communautaire SwiftOnSecurity sur Windows pour enrichir la journalisation. Pendant mon stage, j'ai appliqué des stratégies de groupe de restriction (panneau de configuration, invite de commandes, mises à jour) et durci les paramètres PHP et MariaDB d'un serveur GLPI sous Ubuntu.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Les attaques passent souvent par les postes et les serveurs : durcir le système réduit la surface d'attaque et la journalisation permet de détecter une compromission.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Journalisation avancée avec Sysmon, agent de supervision, stratégies de groupe, suppression des comptes anonymes et mots de passe forts, mises à jour contrôlées.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon" target="_blank" rel="noopener">Microsoft : Sysmon</a></li><li><span class="rk rk-d">Documentation</span><a href="https://github.com/SwiftOnSecurity/sysmon-config" target="_blank" rel="noopener">SwiftOnSecurity : configuration Sysmon</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.cisecurity.org/cis-benchmarks" target="_blank" rel="noopener">CIS Benchmarks</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>La journalisation avancée produit beaucoup de volume : il faut filtrer pour ne garder que l'utile.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Configuration de référence éprouvée, puis ajustement par règles de décodage Wazuh.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/user-manual/capabilities/sec-config-assessment/index.html" target="_blank" rel="noopener">Wazuh : évaluation de la configuration de sécurité (SCA)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=sysmon+wazuh+windows+detection" target="_blank" rel="noopener">Vidéos sur Sysmon et la détection (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://nostarch.com/windows-security-internals" target="_blank" rel="noopener">Windows Security Internals (James Forshaw)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Durcissement manuel ou par référentiel (CIS, ANSSI) : le référentiel garantit la complétude mais doit être adapté pour ne pas casser le service.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas appliqué de référentiel complet ni mesuré le score de conformité de mes machines.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Dans une petite structure, j'appliquerais un référentiel adapté par script, avec contrôle périodique de dérive.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un système sécurisé est un système dont on sait détecter les changements.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'automatiserais le contrôle par un outil de conformité (par exemple le module SCA de Wazuh).</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du durcissement ponctuel à un durcissement mesuré et supervisé.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC34.04Cyber -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC34.04Cyber | Proposer une architecture sécurisée de système d'information pour une petite structure
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img schema"><svg viewBox="0 0 720 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture du Cyber-Lab"><defs><marker id="ah3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="15" y="115" width="120" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="75.0" y="140.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">WAN</text><text x="75.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#44546f">Internet</text><rect x="190" y="100" width="130" height="86" rx="6" fill="#fff4e0" stroke="#c98a1a" stroke-width="1.4"/><text x="255.0" y="140.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">OPNsense</text><text x="255.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#44546f">pare-feu central</text><line x1="135" y1="143" x2="188" y2="143" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><rect x="390" y="18" width="300" height="96" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="402" y="34" text-anchor="start" font-size="12" font-weight="700" fill="#2d4a7a">vmbr1 : TP1</text><rect x="410" y="56" width="110" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="465.0" y="80.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Client Debian</text><rect x="545" y="56" width="125" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="607.5" y="80.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Serveur Ubuntu</text><rect x="390" y="172" width="300" height="96" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="402" y="188" text-anchor="start" font-size="12" font-weight="700" fill="#2d4a7a">vmbr2 : TP2</text><rect x="410" y="210" width="110" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="465.0" y="234.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Client Debian</text><rect x="545" y="210" width="125" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="607.5" y="234.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Serveur Ubuntu</text><line x1="320" y1="125" x2="388" y2="80" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><line x1="320" y1="160" x2="388" y2="215" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><rect x="150" y="225" width="215" height="62" rx="6" fill="#eef8f0" stroke="#3a8f4f" stroke-width="1.4"/><text x="257.5" y="253.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">vmbr0 : WAN et administration</text><text x="257.5" y="270.0" text-anchor="middle" font-size="10.5" fill="#44546f">VM Infra : Zabbix, Guacamole, portail</text><line x1="255" y1="186" x2="255" y2="223" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><text x="360" y="300" text-anchor="middle" font-size="11" fill="#44546f">Un seul pare-feu gère les communications ; chaque TP = un bridge, un client et un serveur</text></svg><figcaption>Architecture du Cyber-Lab (SAÉ 5.01). Schéma explicatif réalisé pour ce portfolio.</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Pendant mon stage, j'ai conçu et monté un testbed en trois zones (WAN, LAN, DMZ), avec deux VLAN, un pare-feu Stormshield, un contrôleur de domaine et un serveur en DMZ. Au semestre 5, j'ai conçu l'architecture du Cyber-Lab : zones par TP, pare-feu central, supervision et accès distant par une passerelle.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Pour une petite structure, une architecture claire et peu coûteuse protège mieux qu'une accumulation d'outils.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Zonage, moindre privilège, flux explicites, supervision dès la conception, documentation des choix.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/definition-dune-architecture-de-passerelle-dinternets-securisee/" target="_blank" rel="noopener">ANSSI : Définition d'une architecture de passerelle Internet sécurisée</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/guide-dhygiene-informatique/" target="_blank" rel="noopener">ANSSI : Guide d'hygiène informatique</a></li><li><span class="rk rk-d">Documentation</span><a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener">NIST : Zero Trust Architecture (SP 800-207)</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Équilibrer sécurité, coût et simplicité d'exploitation pour une équipe réduite.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Réutilisation d'un petit nombre de briques éprouvées (pare-feu, annuaire, supervision) plutôt que de nouveaux outils.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=architecture+réseau+sécurisée+DMZ+segmentation" target="_blank" rel="noopener">Vidéos sur l'architecture réseau sécurisée (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.oreilly.com/library/view/zero-trust-networks/9781492096580/" target="_blank" rel="noopener">Zero Trust Networks (Evan Gilman et Doug Barth)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/netsec/" target="_blank" rel="noopener">Communauté r/netsec</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Architecture en zones classique ou approche « zero trust » : la seconde réduit la confiance accordée au réseau interne, mais demande une identité forte partout.</p>
+                    <p><strong>Limites de la solution :</strong> Mes architectures n'ont pas de redondance et reposent sur un pare-feu unique.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une petite structure, je proposerais le zonage, l'annuaire centralisé, la sauvegarde testée et la supervision, puis le MFA en priorité.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Une architecture sécurisée s'exprime en flux autorisés et en zones de confiance.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je présenterais deux scénarios chiffrés (minimal et renforcé) à la structure.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De l'application d'une architecture imposée à la proposition argumentée.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Architecture à proposer lors de la SAÉ 5.Cyber.03 et du stage.</p>
+                </div>
+            </div>
+        </details>
     </div>
 </details>
 
@@ -1096,6 +1382,7 @@ Files: .txt, .pdf
     <summary class="accordion-title">Programmer</summary>
     <div class="accordion-content">
 
+        <h3 class="niveau">Niveau 2 : Développer une application R&amp;T (BUT2)</h3>
         <!-- AC23.01 -->
         <details class="accordion-subitem">
             <summary class="accordion-subtitle">
@@ -1594,7 +1881,7 @@ def input_monitor():
                 </figure>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Réception TCP par chunks" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="15" y="60" width="130" height="60" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="80.0" y="86.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">Serveur</text><text x="80.0" y="104.0" text-anchor="middle" font-size="11.5" fill="#44546f">un seul send()</text><rect x="185" y="62" width="330" height="26" rx="4" fill="#f0f4ff" stroke="#4a6fa5"/><text x="350" y="79" text-anchor="middle" font-size="12" fill="#1d2f4d">flux TCP : octets de la réponse JSON</text><line x1="145" y1="78" x2="183" y2="76" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="565" y="30" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="46.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="64.0" text-anchor="middle" font-size="11.5" fill="#44546f">chunk 1</text><rect x="565" y="80" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="96.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="114.0" text-anchor="middle" font-size="11.5" fill="#44546f">chunk 2</text><rect x="565" y="130" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="146.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="164.0" text-anchor="middle" font-size="11.5" fill="#44546f">dernier chunk</text><line x1="515" y1="75" x2="563" y2="52" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="515" y1="75" x2="563" y2="100" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="515" y1="75" x2="563" y2="150" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="15" y="150" font-size="11.5" fill="#44546f">Boucle de réception : concaténer les chunks</text><text x="15" y="167" font-size="11.5" fill="#44546f">jusqu'à détecter la fin du message</text><text x="15" y="192" font-size="11.5" fill="#a93226">Limite : une réponse de 16 384 octets exacts rend la détection par taille de chunk ambiguë</text></svg>
+                    <svg viewBox="0 0 720 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Réception TCP par chunks" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="15" y="60" width="130" height="60" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="80.0" y="86.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">Serveur</text><text x="80.0" y="104.0" text-anchor="middle" font-size="11.5" fill="#44546f">un seul send()</text><rect x="185" y="62" width="330" height="26" rx="4" fill="#f0f4ff" stroke="#4a6fa5"/><text x="350" y="79" text-anchor="middle" font-size="12" fill="#1d2f4d">flux TCP : octets de la réponse JSON</text><line x1="145" y1="78" x2="183" y2="76" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><rect x="565" y="30" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="46.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="64.0" text-anchor="middle" font-size="11.5" fill="#44546f">chunk 1</text><rect x="565" y="80" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="96.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="114.0" text-anchor="middle" font-size="11.5" fill="#44546f">chunk 2</text><rect x="565" y="130" width="140" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="146.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">recv(16384)</text><text x="635.0" y="164.0" text-anchor="middle" font-size="11.5" fill="#44546f">dernier chunk</text><line x1="515" y1="75" x2="563" y2="52" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="515" y1="75" x2="563" y2="100" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="515" y1="75" x2="563" y2="150" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="15" y="150" font-size="11.5" fill="#44546f">Boucle de réception : concaténer les chunks</text><text x="15" y="167" font-size="11.5" fill="#44546f">jusqu'à détecter la fin du message</text><text x="15" y="192" font-size="11.5" fill="#a93226">Limite : une réponse de 16 384 octets exacts rend la détection par taille de chunk ambiguë</text></svg>
                     <figcaption>Pourquoi un seul send() peut nécessiter plusieurs recv(). Schéma explicatif réalisé pour ce portfolio.</figcaption>
                 </figure>
                 <div class="reflexion">
@@ -2018,6 +2305,216 @@ def match_logic(text, query1, query2, mode):
             </div>
         </details>
 
+    
+        <h3 class="niveau niveau-new">Niveau 3 : Piloter un projet de développement d'une application R&amp;T (UE 5.3 et 6.3)</h3>
+
+        <!-- AC33.01 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.01 | Élaborer les spécifications techniques et le cahier des charges d'une application informatique
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Travail engagé au semestre 5, à compléter au semestre 6 (stage à partir du 22 février 2027, SAÉ 6.Cyber.01).</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Dans la SAÉ 5.01, j'ai identifié les besoins du portail web du Cyber-Lab (création des TP, test d'isolation, accès aux machines) et constaté que ma première version n'était qu'une maquette aux boutons simulés ; j'ai donc réécrit les exigences pour une page réellement reliée aux actions du lab.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un cahier des charges précis évite de livrer une interface qui ne fait rien : il relie chaque fonction à un résultat vérifiable.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Liste des fonctions attendues, critères de réussite par fonction (par exemple un test d'isolation qui exécute vraiment des commandes), relecture avec la grille du sujet.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.atlassian.com/agile/project-management/user-stories" target="_blank" rel="noopener">Atlassian : rédiger des user stories</a></li><li><span class="rk rk-d">Documentation</span><a href="https://httpd.apache.org/docs/2.4/" target="_blank" rel="noopener">Documentation Apache (portail web)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/" target="_blank" rel="noopener">ANSSI : bonnes pratiques de développement sécurisé</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Ma première version répondait à l'aspect visuel et non à la fonction : il a fallu repartir du besoin.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai associé chaque bouton à une action et à un test de validation.</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://alistaircockburn.com/" target="_blank" rel="noopener">Writing Effective Use Cases (Alistair Cockburn)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=rédiger+cahier+des+charges+informatique" target="_blank" rel="noopener">Vidéos sur le cahier des charges (recherche YouTube)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/softwareengineering/" target="_blank" rel="noopener">Communauté r/softwareengineering</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Cahier des charges complet d'avance ou itérations courtes : pour un petit projet, un cahier court et des itérations évitent les erreurs d'interprétation.</p>
+                    <p><strong>Limites de la solution :</strong> Mes spécifications ne sont pas validées par un utilisateur final.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je ferais valider les besoins par le demandeur et je lierais chaque exigence à un test d'acceptation.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Une spécification se vérifie : chaque exigence doit pouvoir être testée.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je ferais tester un prototype par un utilisateur avant de coder.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De l'application conçue à partir d'un énoncé complet (S3) à la formulation du besoin moi-même.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Version finale de la solution et recette à la soutenance.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC33.02 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.02 | Mettre en place un environnement de travail collaboratif informatique
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai utilisé GitLab de l'université pour le dossier d'exploitation d'un site réseau : dépôt partagé, configurations Cisco des routeurs et des switchs, fichiers de documentation, tags v1 et v2 pour figer les versions, procédure commune pour appliquer les configurations. Au semestre 3, j'avais utilisé Trello et Git pour coordonner l'équipe.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Versionner les configurations réseau permet de revenir en arrière, de savoir qui a changé quoi, et de partager sans écraser le travail des autres.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Répartition de dossiers par équipement, messages de validation clairs, tags de version, vérification de la configuration dans Packet Tracer avant de valider.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://git-scm.com/book/fr/v2" target="_blank" rel="noopener">Pro Git, version française</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.gitlab.com/" target="_blank" rel="noopener">Documentation GitLab</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.conventionalcommits.org/fr/v1.0.0/" target="_blank" rel="noopener">Conventional Commits</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Des conflits de modification et des habitudes différentes de nommage au sein du trinôme.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Nous avons fixé une convention de nommage et de messages de validation et chacun travaille dans son dossier.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@grafikart/search?query=git" target="_blank" rel="noopener">Vidéos Git sur la chaîne Grafikart (recherche ciblée)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.oreilly.com/" target="_blank" rel="noopener">Version Control with Git (Loeliger et McCullough)</a></li><li><span class="rk rk-f">Forum</span><a href="https://stackoverflow.com/questions/tagged/git" target="_blank" rel="noopener">Stack Overflow : questions étiquetées git</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Fichiers partagés ou dépôt Git : Git assure l'historique et la relecture, au prix d'un apprentissage.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'utilise pas encore de relecture par demandes de fusion ni d'intégration continue.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je protégerais la branche principale et j'exigerais une relecture avant tout changement de configuration.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Versionner les configurations réseau est une pratique d'exploitation à part entière.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'automatiserais la vérification de la syntaxe des configurations à chaque validation.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De l'usage de Git comme sauvegarde à un usage collaboratif par versions.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC33.03 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.03 | Participer à la formation des utilisateurs
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Peu de preuves à ce jour : cet apprentissage sera développé au semestre 6. J'indique ce qui est déjà acquis et ce que je prévois.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai transmis oralement et par écrit des procédures aux agents pendant mon stage de deuxième année (utilisation des lecteurs réseau, des imprimantes déployées par stratégie de groupe, accès à l'assistance). Le Cyber-Lab est destiné à des enseignants et des étudiants : un guide d'utilisation de son portail est prévu.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une solution non comprise par ses utilisateurs n'est pas utilisée : former, c'est réduire les tickets d'assistance.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Explications au poste de l'agent, fiches d'instructions courtes avec captures, documentation d'usage séparée de la documentation technique.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://secnumacademie.gouv.fr/" target="_blank" rel="noopener">ANSSI : sensibilisation (SecNumacadémie)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://diataxis.fr/how-to-guides/" target="_blank" rel="noopener">Diátaxis : écrire des guides pratiques</a></li><li><span class="rk rk-d">Documentation</span><a href="https://developers.google.com/tech-writing" target="_blank" rel="noopener">Google : rédaction technique pour des publics non techniques</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Adapter le vocabulaire à des utilisateurs non techniciens.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai remplacé les termes techniques par des actions concrètes (où cliquer, ce qui doit s'afficher).</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://sensible.com/dont-make-me-think/" target="_blank" rel="noopener">Don't Make Me Think (Steve Krug)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=former+les+utilisateurs+nouvel+outil+informatique" target="_blank" rel="noopener">Vidéos sur la formation des utilisateurs (recherche YouTube)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/sysadmin/" target="_blank" rel="noopener">Communauté r/sysadmin</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Formation en présentiel ou fiches seules : les fiches passent à l'échelle, la présence lève les blocages.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas mesuré l'effet de mes explications (nombre de tickets, enquête).</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une PME, je préparerais une session courte, une fiche d'une page et un canal pour les questions.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>La formation est un livrable du projet, avec ses critères de réussite.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je mesurerais l'effet avec un questionnaire simple après la formation.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Premières explications en stage ; guide d'usage prévu pour le Cyber-Lab.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Guide d'utilisation du Cyber-Lab et retour des utilisateurs au semestre 6.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC33.04 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.04 | Déployer et maintenir une solution informatique
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai déployé et maintenu la pile Wazuh (indexer, manager, filebeat, dashboard) : après un crash de l'indexer dans le Proxmox imbriqué, j'ai adapté le processeur de la VM, repris l'installation depuis zéro en suivant la documentation officielle, prolongé les délais de démarrage des services, réglé la machine virtuelle Java et la mémoire, changé les mots de passe de l'API, gelé le dépôt pour éviter une mise à jour imprévue et sauvegardé les configurations. Pour le Cyber-Lab, j'ai converti les VM d'origine en templates Proxmox.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une solution se juge dans la durée : démarrer, résister à une mise à jour, se sauvegarder et se restaurer.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Installation par étapes (indexer, puis manager, puis dashboard), lecture des journaux systemd, ajustements par fichiers de surcharge, sauvegarde des configurations en archive.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/installation-guide/index.html" target="_blank" rel="noopener">Wazuh : guide d'installation (étape par étape)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html" target="_blank" rel="noopener">systemd : surcharge d'unités (drop-in)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://pve.proxmox.com/pve-docs/chapter-qm.html" target="_blank" rel="noopener">Proxmox VE : types de processeur des machines virtuelles</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Sans KVM, le démarrage de l'indexer dépassait le délai prévu par défaut ; des versions mélangées de Wazuh avaient aussi créé des incohérences.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Alignement des versions sur une seule (4.14), délais de démarrage relevés par service, vérification de l'état à chaque étape avant de passer à la suivante.</p>
+                    <ul class="res"><li><span class="rk rk-f">Forum</span><a href="https://github.com/wazuh/wazuh/discussions" target="_blank" rel="noopener">Communauté Wazuh sur Slack et GitHub (discussions)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=wazuh+installation+step+by+step" target="_blank" rel="noopener">Vidéos d'installation de Wazuh (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.brendangregg.com/systems-performance-2nd-edition-book.html" target="_blank" rel="noopener">Linux Troubleshooting (Brendan Gregg : Systems Performance)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Script d'installation tout-en-un ou installation étape par étape : la seconde est plus longue mais permet de diagnostiquer chaque composant.</p>
+                    <p><strong>Limites de la solution :</strong> Ma solution tourne sur une machine unique et avec des contournements propres à l'imbrication ; elle n'est pas dimensionnée pour de la production.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En production, je séparerais les composants sur des machines distinctes, je planifierais les mises à jour et testerais la restauration.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Maintenir, c'est savoir diagnostiquer : lire un journal, isoler un composant, vérifier.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je testerais la restauration depuis la sauvegarde dès la première installation.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du déploiement qui marche au déploiement que je sais réparer.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC33.05 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.05 | S'informer sur les évolutions et les nouveautés technologiques
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai mené des recherches documentaires pour comparer des outils d'automatisation (n8n et Ansible) pour le Cyber-Lab, étudié la mise à l'échelle automatique dans Kubernetes pour la Mission 02, suivi les versions de Wazuh et préparé un exposé sur la réglementation européenne de la conduite automatisée.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Les outils changent vite : choisir demande de comparer des critères (maturité, support, coût, sécurité).</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Documentation officielle, notes de version, comparaison par critères, test sur la maquette avant de trancher.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener">CERT-FR : alertes et bulletins</a></li><li><span class="rk rk-d">Documentation</span><a href="https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/" target="_blank" rel="noopener">Kubernetes : mise à l'échelle automatique (HPA)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.n8n.io/" target="_blank" rel="noopener">Documentation n8n</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Trouver des sources fiables et distinguer l'information marketing de l'information technique.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Je privilégie la documentation officielle, les notes de version et les tests plutôt que les articles comparatifs.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://docs.ansible.com/" target="_blank" rel="noopener">Documentation Ansible</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@TechWorldwithNana/search?query=kubernetes" target="_blank" rel="noopener">Vidéos Kubernetes sur la chaîne TechWorld with Nana (recherche ciblée)</a></li><li><span class="rk rk-o">Outil</span><a href="https://roadmap.sh/devops" target="_blank" rel="noopener">roadmap.sh : parcours DevOps</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Veille passive (lectures au fil de l'eau) ou organisée (agrégateur, sources identifiées) : la seconde est plus régulière.</p>
+                    <p><strong>Limites de la solution :</strong> Ma veille est réactive, déclenchée par les projets, pas planifiée.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, j'abonnerais l'équipe aux bulletins du CERT-FR et aux notes de version des produits utilisés.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un choix technique s'appuie sur des critères écrits et un test.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je tiendrais un tableau de veille hebdomadaire daté.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la recherche d'un tutoriel à la comparaison d'options selon des critères.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC33.06 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC33.06 | Sécuriser l'environnement numérique d'une application
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Pour le Cyber-Lab, j'ai isolé chaque TP derrière le pare-feu central OPNsense. Sur Wazuh, j'ai changé les mots de passe par défaut et protégé l'API. Pendant mon stage, j'ai durci GLPI (répertoires sensibles hors de la racine web, cookies HttpOnly et SameSite) et sécurisé Remotely (HTTPS, LDAP, compte de service limité). Dans Kubernetes, les secrets passent par des objets Secret et non par des variables en clair.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une application est sûre si son environnement l'est : réseau, comptes, secrets, mises à jour.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Isolation par zone, moindre privilège, durcissement des services, secrets séparés de la configuration, gel des versions.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://owasp.org/www-project-application-security-verification-standard/" target="_blank" rel="noopener">OWASP : Application Security Verification Standard</a></li><li><span class="rk rk-d">Documentation</span><a href="https://kubernetes.io/docs/concepts/configuration/secret/" target="_blank" rel="noopener">Kubernetes : Secrets</a></li><li><span class="rk rk-d">Documentation</span><a href="https://help.glpi-project.org/" target="_blank" rel="noopener">GLPI : sécurité de l'installation</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Arbitrer entre sécurité et fonctionnement : par exemple des règles trop strictes bloquaient les flux nécessaires du lab.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Règles ouvertes une par une, testées, avec une règle finale de refus.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/recommandations-de-securite-relatives-a-un-systeme-gnulinux/" target="_blank" rel="noopener">ANSSI : Recommandations de sécurité relatives à un système GNU/Linux</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=OWASP+top+10+explained" target="_blank" rel="noopener">Vidéos sur la sécurité applicative (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.oreilly.com/" target="_blank" rel="noopener">Web Application Security (Andrew Hoffman)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Sécurité périmétrique ou défense en profondeur : la seconde limite l'impact d'une faille en cas de contournement du pare-feu.</p>
+                    <p><strong>Limites de la solution :</strong> Les Secret Kubernetes ne sont qu'encodés par défaut ; je n'ai pas chiffré leur stockage ni mis en place de gestionnaire de secrets.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En production, j'ajouterais un coffre à secrets, une analyse de vulnérabilités régulière et la revue des droits.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>La sécurité se construit couche par couche, et chaque couche se teste.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'automatiserais le contrôle de conformité des configurations.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du durcissement d'un service isolé à la sécurisation d'un environnement complet.</p>
+                </div>
+            </div>
+        </details>
     </div>
 </details>
 
@@ -2028,6 +2525,7 @@ def match_logic(text, query1, query2, mode):
     <summary class="accordion-title">Connecter</summary>
     <div class="accordion-content">
 
+        <h3 class="niveau">Niveau 2 : Maîtriser les différentes composantes des solutions de connexion des entreprises et des usagers (BUT2)</h3>
         <!-- AC22.01 -->
         <details class="accordion-subitem">
             <summary class="accordion-subtitle">
@@ -2135,7 +2633,7 @@ def match_logic(text, query1, query2, mode):
                 <p><strong>Preuves issues du projet</strong></p>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaîne de réception FM sous GNU Radio" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="6" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="60" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">PlutoSDR Source</text><text x="60" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">2 048 000 Hz</text><rect x="126" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="180" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Low Pass Filter</text><text x="180" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">filtre les voisins</text><rect x="246" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="300" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Rational Resampler</text><text x="300" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">décimation dRS = 32</text><rect x="366" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="420" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">WBFM Receive</text><text x="420" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">démodulation FM</text><rect x="486" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="540" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Rational Resampler</text><text x="540" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">dAD = 3/4</text><rect x="606" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="660" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Audio Sink</text><text x="660" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">48 000 Hz</text><line x1="114" y1="85" x2="126" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="234" y1="85" x2="246" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="354" y1="85" x2="366" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="474" y1="85" x2="486" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="594" y1="85" x2="606" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="360" y="160" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Fs = samp_rate / dRS × dAD = 2 048 000 / 32 × (3/4) = 48 000 Hz</text><text x="360" y="182" text-anchor="middle" font-size="11.5" fill="#44546f">Le débit final doit correspondre à celui de la carte son (48 kHz ou 44,1 kHz)</text></svg>
+                    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chaîne de réception FM sous GNU Radio" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="6" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="60" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">PlutoSDR Source</text><text x="60" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">2 048 000 Hz</text><rect x="126" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="180" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Low Pass Filter</text><text x="180" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">filtre les voisins</text><rect x="246" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="300" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Rational Resampler</text><text x="300" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">décimation dRS = 32</text><rect x="366" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="420" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">WBFM Receive</text><text x="420" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">démodulation FM</text><rect x="486" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="540" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Rational Resampler</text><text x="540" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">dAD = 3/4</text><rect x="606" y="50" width="108" height="70" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="660" y="80" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d2f4d">Audio Sink</text><text x="660" y="98" text-anchor="middle" font-size="9.5" fill="#44546f">48 000 Hz</text><line x1="114" y1="85" x2="126" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="234" y1="85" x2="246" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="354" y1="85" x2="366" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="474" y1="85" x2="486" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="594" y1="85" x2="606" y2="85" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><text x="360" y="160" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Fs = samp_rate / dRS × dAD = 2 048 000 / 32 × (3/4) = 48 000 Hz</text><text x="360" y="182" text-anchor="middle" font-size="11.5" fill="#44546f">Le débit final doit correspondre à celui de la carte son (48 kHz ou 44,1 kHz)</text></svg>
                     <figcaption>Chaîne de réception FM et relation entre les taux d'échantillonnage. Schéma explicatif réalisé pour ce portfolio.</figcaption>
                 </figure>
                 <div class="reflexion">
@@ -2268,7 +2766,7 @@ k1tt3ns@target:~$ sudo /usr/bin/vim
                 <p><strong>Preuves issues du projet</strong></p>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Port knocking avec deux terminaux" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><text x="20" y="30" font-size="12.5" font-weight="600" fill="#1d2f4d">Terminal 1</text><rect x="130" y="14" width="540" height="24" rx="4" fill="#f0f4ff" stroke="#4a6fa5"/><text x="400" y="31" text-anchor="middle" font-size="12" fill="#1d2f4d">ssh utilisateur@10.16.20.187 lancé en premier, en attente (SYN en cours)</text><text x="20" y="80" font-size="12.5" font-weight="600" fill="#1d2f4d">Terminal 2</text><rect x="250" y="64" width="150" height="24" rx="4" fill="#fff4e0" stroke="#c98a1a"/><text x="325" y="81" text-anchor="middle" font-size="12" fill="#6b4a00">nmap 10.16.20.187 -r</text><text x="20" y="130" font-size="12.5" font-weight="600" fill="#1d2f4d">Port 22 (cible)</text><rect x="130" y="114" width="520" height="24" rx="4" fill="#eee" stroke="#bbb"/><text x="200" y="131" text-anchor="middle" font-size="11.5" fill="#666">filtré</text><rect x="405" y="114" width="130" height="24" rx="4" fill="#dff3e3" stroke="#3a8f4f"/><text x="470" y="131" text-anchor="middle" font-size="11.5" fill="#1f5b2e">ouvert (fenêtre courte)</text><text x="600" y="131" text-anchor="middle" font-size="11.5" fill="#666">refermé</text><line x1="325" y1="88" x2="405" y2="112" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="130" y1="165" x2="670" y2="165" stroke="#999" stroke-width="1"/><text x="670" y="182" text-anchor="end" font-size="11" fill="#666">temps</text><text x="360" y="198" text-anchor="middle" font-size="11.5" fill="#44546f">La poignée de main TCP (SYN, SYN-ACK, ACK) doit se terminer dans la fenêtre d'ouverture</text></svg>
+                    <svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Port knocking avec deux terminaux" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><text x="20" y="30" font-size="12.5" font-weight="600" fill="#1d2f4d">Terminal 1</text><rect x="130" y="14" width="540" height="24" rx="4" fill="#f0f4ff" stroke="#4a6fa5"/><text x="400" y="31" text-anchor="middle" font-size="12" fill="#1d2f4d">ssh utilisateur@10.16.20.187 lancé en premier, en attente (SYN en cours)</text><text x="20" y="80" font-size="12.5" font-weight="600" fill="#1d2f4d">Terminal 2</text><rect x="250" y="64" width="150" height="24" rx="4" fill="#fff4e0" stroke="#c98a1a"/><text x="325" y="81" text-anchor="middle" font-size="12" fill="#6b4a00">nmap 10.16.20.187 -r</text><text x="20" y="130" font-size="12.5" font-weight="600" fill="#1d2f4d">Port 22 (cible)</text><rect x="130" y="114" width="520" height="24" rx="4" fill="#eee" stroke="#bbb"/><text x="200" y="131" text-anchor="middle" font-size="11.5" fill="#666">filtré</text><rect x="405" y="114" width="130" height="24" rx="4" fill="#dff3e3" stroke="#3a8f4f"/><text x="470" y="131" text-anchor="middle" font-size="11.5" fill="#1f5b2e">ouvert (fenêtre courte)</text><text x="600" y="131" text-anchor="middle" font-size="11.5" fill="#666">refermé</text><line x1="325" y1="88" x2="405" y2="112" stroke="#4a6fa5" stroke-width="1.8" marker-end="url(#ah)"/><line x1="130" y1="165" x2="670" y2="165" stroke="#999" stroke-width="1"/><text x="670" y="182" text-anchor="end" font-size="11" fill="#666">temps</text><text x="360" y="198" text-anchor="middle" font-size="11.5" fill="#44546f">La poignée de main TCP (SYN, SYN-ACK, ACK) doit se terminer dans la fenêtre d'ouverture</text></svg>
                     <figcaption>Principe de la technique des deux terminaux pour le port knocking. Schéma explicatif réalisé pour ce portfolio.</figcaption>
                 </figure>
                 <div class="reflexion">
@@ -2400,7 +2898,7 @@ router ospf 2
                 </figure>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual OSPF et tunnel GRE entre R1 et R3" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="30" y="70" width="110" height="50" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="85.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R1</text><text x="85.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">site gauche</text><rect x="305" y="70" width="110" height="50" rx="6" fill="#f6f6f6" stroke="#888" stroke-width="1.4"/><text x="360.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R2</text><text x="360.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">opérateur (transit)</text><rect x="580" y="70" width="110" height="50" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R3</text><text x="635.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">site droit</text><line x1="140" y1="95" x2="305" y2="95" stroke="#4a6fa5" stroke-width="2"/><line x1="415" y1="95" x2="580" y2="95" stroke="#4a6fa5" stroke-width="2"/><text x="222" y="86" text-anchor="middle" font-size="11" fill="#44546f">OSPF 1 (physique)</text><text x="497" y="86" text-anchor="middle" font-size="11" fill="#44546f">OSPF 1 (physique)</text><path d="M 85 70 C 85 20, 635 20, 635 70" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6 4"/><text x="360" y="30" text-anchor="middle" font-size="12" font-weight="600" fill="#a93226">Tunnel GRE 172.30.255.0/30 (OSPF 2)</text><text x="360" y="52" text-anchor="middle" font-size="11" fill="#a93226">redistribute ospf 1 et redistribute connected sur R1 et R3</text><rect x="30" y="140" width="660" height="38" rx="6" fill="#fff8e5" stroke="#d9b44a"/><text x="360" y="157" text-anchor="middle" font-size="11.5" fill="#6b4a00">R2 ne voit que les réseaux de transit : les VLANs et la DMZ restent dans le processus OSPF 2</text><text x="360" y="172" text-anchor="middle" font-size="11.5" fill="#6b4a00">et ne fuient pas vers l'opérateur.</text></svg>
+                    <svg viewBox="0 0 720 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual OSPF et tunnel GRE entre R1 et R3" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="30" y="70" width="110" height="50" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="85.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R1</text><text x="85.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">site gauche</text><rect x="305" y="70" width="110" height="50" rx="6" fill="#f6f6f6" stroke="#888" stroke-width="1.4"/><text x="360.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R2</text><text x="360.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">opérateur (transit)</text><rect x="580" y="70" width="110" height="50" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="635.0" y="91.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2f4d">R3</text><text x="635.0" y="109.0" text-anchor="middle" font-size="11.5" fill="#44546f">site droit</text><line x1="140" y1="95" x2="305" y2="95" stroke="#4a6fa5" stroke-width="2"/><line x1="415" y1="95" x2="580" y2="95" stroke="#4a6fa5" stroke-width="2"/><text x="222" y="86" text-anchor="middle" font-size="11" fill="#44546f">OSPF 1 (physique)</text><text x="497" y="86" text-anchor="middle" font-size="11" fill="#44546f">OSPF 1 (physique)</text><path d="M 85 70 C 85 20, 635 20, 635 70" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6 4"/><text x="360" y="30" text-anchor="middle" font-size="12" font-weight="600" fill="#a93226">Tunnel GRE 172.30.255.0/30 (OSPF 2)</text><text x="360" y="52" text-anchor="middle" font-size="11" fill="#a93226">redistribute ospf 1 et redistribute connected sur R1 et R3</text><rect x="30" y="140" width="660" height="38" rx="6" fill="#fff8e5" stroke="#d9b44a"/><text x="360" y="157" text-anchor="middle" font-size="11.5" fill="#6b4a00">R2 ne voit que les réseaux de transit : les VLANs et la DMZ restent dans le processus OSPF 2</text><text x="360" y="172" text-anchor="middle" font-size="11.5" fill="#6b4a00">et ne fuient pas vers l'opérateur.</text></svg>
                     <figcaption>Rôle des deux processus OSPF avec le tunnel GRE entre R1 et R3. Schéma explicatif réalisé pour ce portfolio.</figcaption>
                 </figure>
                 <div class="reflexion">
@@ -2507,7 +3005,7 @@ router ospf 2
                 <p><strong>Preuves issues du projet</strong></p>
 
                 <figure class="proof-img schema">
-                    <svg viewBox="0 0 720 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Canaux Wi-Fi 2,4 GHz" style="width:100%;height:auto;background:#fff;font-family:'Segoe UI',Arial,sans-serif"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><line x1="30" y1="140" x2="700" y2="140" stroke="#999"/><path d="M 22.5 140 C 46.25 40, 93.75 40, 117.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="70.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">1</text><path d="M 65.5 140 C 89.25 40, 136.75 40, 160.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="113.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">2</text><path d="M 108.5 140 C 132.25 40, 179.75 40, 203.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="156.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">3</text><path d="M 151.5 140 C 175.25 40, 222.75 40, 246.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="199.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">4</text><path d="M 194.5 140 C 218.25 40, 265.75 40, 289.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="242.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">5</text><path d="M 237.5 140 C 261.25 40, 308.75 40, 332.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="285.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">6</text><path d="M 280.5 140 C 304.25 40, 351.75 40, 375.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="328.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">7</text><path d="M 323.5 140 C 347.25 40, 394.75 40, 418.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="371.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">8</text><path d="M 366.5 140 C 390.25 40, 437.75 40, 461.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="414.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">9</text><path d="M 409.5 140 C 433.25 40, 480.75 40, 504.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="457.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">10</text><path d="M 452.5 140 C 476.25 40, 523.75 40, 547.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="500.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">11</text><path d="M 495.5 140 C 519.25 40, 566.75 40, 590.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="543.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">12</text><path d="M 538.5 140 C 562.25 40, 609.75 40, 633.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="586.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">13</text><text x="370" y="180" text-anchor="middle" font-size="11.5" fill="#44546f">Bande 2,4 GHz : canaux de 22 MHz espacés de 5 MHz, seuls 1, 6 et 11 ne se chevauchent pas (en bleu)</text></svg>
+                    <svg viewBox="0 0 720 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Canaux Wi-Fi 2,4 GHz" class="u-competences-01"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><line x1="30" y1="140" x2="700" y2="140" stroke="#999"/><path d="M 22.5 140 C 46.25 40, 93.75 40, 117.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="70.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">1</text><path d="M 65.5 140 C 89.25 40, 136.75 40, 160.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="113.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">2</text><path d="M 108.5 140 C 132.25 40, 179.75 40, 203.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="156.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">3</text><path d="M 151.5 140 C 175.25 40, 222.75 40, 246.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="199.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">4</text><path d="M 194.5 140 C 218.25 40, 265.75 40, 289.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="242.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">5</text><path d="M 237.5 140 C 261.25 40, 308.75 40, 332.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="285.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">6</text><path d="M 280.5 140 C 304.25 40, 351.75 40, 375.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="328.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">7</text><path d="M 323.5 140 C 347.25 40, 394.75 40, 418.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="371.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">8</text><path d="M 366.5 140 C 390.25 40, 437.75 40, 461.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="414.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">9</text><path d="M 409.5 140 C 433.25 40, 480.75 40, 504.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="457.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">10</text><path d="M 452.5 140 C 476.25 40, 523.75 40, 547.5 140" fill="#2a6fdb" fill-opacity="0.12" stroke="#2a6fdb" stroke-opacity="0.9" stroke-width="2.2"/><text x="500.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4fa0">11</text><path d="M 495.5 140 C 519.25 40, 566.75 40, 590.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="543.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">12</text><path d="M 538.5 140 C 562.25 40, 609.75 40, 633.5 140" fill="#aaa" fill-opacity="0.12" stroke="#aaa" stroke-opacity="0.55" stroke-width="1"/><text x="586.0" y="158" text-anchor="middle" font-size="11.5" font-weight="400" fill="#777">13</text><text x="370" y="180" text-anchor="middle" font-size="11.5" fill="#44546f">Bande 2,4 GHz : canaux de 22 MHz espacés de 5 MHz, seuls 1, 6 et 11 ne se chevauchent pas (en bleu)</text></svg>
                     <figcaption>Chevauchement des canaux Wi-Fi en 2,4 GHz. Schéma explicatif réalisé pour ce portfolio.</figcaption>
                 </figure>
                 <div class="reflexion">
@@ -2647,6 +3145,186 @@ Prod. VLAN30    Bloqué(sw)   Bloqué(FW)        Bloqué(FW)  Bloqué(FW)    Non
         </details>
 
 
+    
+        <h3 class="niveau niveau-new">Niveau 3 : Déployer une solution de connexion ou de communication sur IP (UE 5.2 et 6.2)</h3>
+
+        <!-- AC32.01 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC32.01 | Déployer un système de communication pour l'entreprise
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Peu de preuves à ce jour : cet apprentissage sera développé au semestre 6. J'indique ce qui est déjà acquis et ce que je prévois.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Pendant mon stage de deuxième année, j'ai installé et raccordé des postes de téléphonie IP Cisco dans un cinéma : vérification du démarrage et de la récupération DHCP, câblage RJ45 avec alimentation PoE, puis provisionnement des lignes sur la plateforme cloud Webex.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un système de communication doit fonctionner dès la première utilisation par des agents qui ne sont pas techniciens : le déploiement doit donc être testé avant l'installation.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Tests de démarrage et DHCP en amont, pose des postes, brassage, configuration des lignes dans l'interface Webex.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.cisco.com/c/en/us/products/collaboration-endpoints/unified-ip-phone-8800-series/index.html" target="_blank" rel="noopener">Cisco : téléphones IP de la série 8800</a></li><li><span class="rk rk-d">Documentation</span><a href="https://help.webex.com/" target="_blank" rel="noopener">Webex : centre d'aide</a></li><li><span class="rk rk-d">Documentation</span><a href="https://standards.ieee.org/" target="_blank" rel="noopener">IEEE 802.3af/at : alimentation PoE (présentation)</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Je n'ai pas configuré moi-même les services de téléphonie (plan de numérotation, qualité de service) : ils étaient gérés par la plateforme cloud.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai suivi la configuration réalisée par l'équipe pour comprendre l'organisation des lignes.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@JeremysITLab/search?query=VoIP" target="_blank" rel="noopener">Vidéos sur la voix sur IP (chaîne Jeremy's IT Lab, recherche ciblée)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.ciscopress.com/" target="_blank" rel="noopener">Voice over IP Fundamentals (Cisco Press)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/ccna/" target="_blank" rel="noopener">Communauté r/ccna</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Téléphonie sur site (IPBX) ou cloud : le cloud simplifie l'exploitation mais ajoute une dépendance à la connexion Internet.</p>
+                    <p><strong>Limites de la solution :</strong> Mon expérience porte sur le raccordement et peu sur l'administration d'un IPBX ou la QoS voix.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une petite structure, je vérifierais le dimensionnement du lien, la QoS de la voix et un plan de secours en cas de coupure Internet.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Le déploiement physique (PoE, câblage, DHCP) conditionne tout le reste.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je testerais la qualité de la voix sous charge avant la mise en service.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Premier contact avec la voix sur IP en situation réelle.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Compléments au semestre 6 selon les missions de stage et les ressources de communications.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC32.02 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC32.02 | Déployer un réseau d'accès sans fil pour le réseau d'entreprise en intégrant les enjeux de la sécurité
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Travail engagé au semestre 5, à compléter au semestre 6 (stage à partir du 22 février 2027, SAÉ 6.Cyber.01).</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Au TP R501, j'ai mis en place un portail captif pfSense authentifié par comptes locaux, puis par Active Directory (LDAP), puis par RADIUS (rôle NPS). Pour le POC Wi-Fi, je prépare une architecture avec un contrôleur Cisco C9130 et une borne C9120, des VLAN de gestion, de LAN, d'IoT et d'invités, un SSID IoT à clé partagée, un SSID invité à portail captif et un SSID sécurisé en 802.1X. Pendant mon stage, j'ai aussi installé des bornes Wi-Fi.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un réseau sans fil d'entreprise doit séparer les usages (visiteurs, objets, employés) et authentifier chacun selon son niveau de confiance.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Zone de portail captif sur le LAN pfSense, serveur d'authentification LDAP puis RADIUS, groupe AD dédié, plan de VLAN et d'adressage pour le POC, site survey avec Ekahau prévu pour la couverture.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://docs.netgate.com/pfsense/en/latest/captiveportal/index.html" target="_blank" rel="noopener">pfSense : portail captif (documentation Netgate)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-top" target="_blank" rel="noopener">Microsoft : serveur NPS</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.rfc-editor.org/rfc/rfc2865" target="_blank" rel="noopener">RFC 2865 : protocole RADIUS</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Le test RADIUS échouait avec un code de refus (raison 66) : la méthode d'authentification proposée n'était pas acceptée par le serveur.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai lu le journal du serveur d'accès réseau, identifié la méthode non autorisée dans la stratégie, puis corrigé la stratégie pour que l'authentification aboutisse.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ekahau.com/" target="_blank" rel="noopener">Ekahau : mesure de couverture Wi-Fi</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.cwnp.com/" target="_blank" rel="noopener">CWNA Certified Wireless Network Administrator (Sybex)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=wifi+802.1x+radius+nps+portail+captif" target="_blank" rel="noopener">Vidéos Wi-Fi et 802.1X (recherche YouTube)</a></li><li><span class="rk rk-f">Forum</span><a href="https://forum.netgate.com/" target="_blank" rel="noopener">Forum Netgate pfSense</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Portail captif, PSK ou 802.1X : le portail est simple pour les invités mais ne chiffre pas ; le 802.1X est plus sûr et plus lourd à déployer.</p>
+                    <p><strong>Limites de la solution :</strong> Mon portail capture le trafic HTTP et pose des problèmes avec HTTPS et les terminaux sans navigateur ; ma couverture n'est pas encore validée par une mesure.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une PME, je séparerais invités et employés par SSID et VLAN, j'imposerais le 802.1X aux employés et je mesurerais la couverture avant d'acheter les bornes.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Le choix d'une méthode d'authentification dépend de l'usage et de ce que le terminal sait faire.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je réaliserais le relevé de couverture avant de fixer le nombre de bornes.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du réglage d'une borne au semestre 4 à une architecture complète avec authentification.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Finalisation du POC, résultats de couverture et tests des trois SSID au semestre 6.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC32.03 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC32.03 | Déployer un réseau d'accès fixe ou mobile pour un opérateur de télécommunications en intégrant la sécurité
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Peu de preuves à ce jour : cet apprentissage sera développé au semestre 6. J'indique ce qui est déjà acquis et ce que je prévois.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Mon parcours Cybersécurité traite peu cet apprentissage. J'ai analysé une capture 4G/LTE d'un réseau d'opérateur au semestre 4 (procédures d'attachement et flux de voix) et configuré des routeurs 4G (APN) pendant mon stage.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Comprendre l'accès mobile aide à sécuriser les liaisons de secours et à lire les flux d'un opérateur.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Lecture de la capture avec les outils d'analyse de paquets et du cours sur la structure de trame LTE ; paramétrage de l'APN dans l'interface des routeurs.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.sharetechnote.com/html/Handbook_LTE_FrameStructure.html" target="_blank" rel="noopener">ShareTechnote : structure de trame LTE</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.3gpp.org/specifications-technologies" target="_blank" rel="noopener">3GPP : spécifications</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.arcep.fr/" target="_blank" rel="noopener">ARCEP : fréquences des réseaux mobiles</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Les procédures du plan de contrôle (NAS, EPS) sont nombreuses et il faut les replacer dans le bon ordre pour comprendre une capture.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai tracé chronologiquement l'attachement puis l'établissement d'appel en m'appuyant sur le cours.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=LTE+attach+procedure+explained" target="_blank" rel="noopener">Vidéos sur la structure d'un réseau LTE (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://onlinelibrary.wiley.com/" target="_blank" rel="noopener">LTE for UMTS (Holma et Toskala)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/telecom/" target="_blank" rel="noopener">Communauté r/telecom</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Analyser une capture ou configurer un cœur de réseau : la première aide à comprendre sans le matériel de l'opérateur.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas déployé de réseau d'accès opérateur ni sa sécurité (authentification SIM, chiffrement) ; mon acquis est surtout de lecture.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une entreprise, la connaissance des flux 4G/5G sert à évaluer une solution de secours mobile et ses risques.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Lire un protocole dans une capture est une compétence de dépannage et de sécurité.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je reproduirais l'attachement sur une maquette pour comparer la théorie à l'observation.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la lecture de trames à une vision des procédures d'un réseau mobile.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>À développer selon le cours de systèmes télécoms et les missions du semestre 6.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC32.04 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC32.04 | Permettre aux collaborateurs de se connecter de manière sécurisée au système d'information de l'entreprise
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img"><img src="images/rdl_dev.jpg" alt="Console Remotely" loading="lazy"><figcaption>Liste des machines connectées à la console Remotely, authentifiée par LDAP (stage).</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>Pendant mon stage, j'ai déployé la plateforme de téléassistance Remotely derrière un reverse proxy Nginx en HTTPS (TLS 1.2 et 1.3), avec authentification LDAP sur Active Directory par un compte de service limité, dans une DMZ protégée par fail2ban. Au semestre 5, j'ai installé Apache Guacamole pour l'accès distant aux machines du Cyber-Lab, et monté un portail captif RADIUS. Au semestre 4, j'avais configuré des tunnels IPsec/GRE entre deux sites.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Permettre l'accès à distance sans ouvrir le réseau : les accès doivent être authentifiés, chiffrés, tracés et limités.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>DMZ, redirection 80 vers 443, certificat, comptes centralisés par LDAP, principe du moindre privilège pour le compte de service, passerelle web (Guacamole) pour ne pas exposer RDP ou SSH.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://github.com/immense/Remotely" target="_blank" rel="noopener">Remotely : dépôt officiel et documentation</a></li><li><span class="rk rk-d">Documentation</span><a href="https://guacamole.apache.org/doc/gug/" target="_blank" rel="noopener">Apache Guacamole : manuel utilisateur</a></li><li><span class="rk rk-d">Documentation</span><a href="https://nginx.org/en/docs/http/ngx_http_proxy_module.html" target="_blank" rel="noopener">Nginx : module proxy</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>La mise en place de l'authentification LDAP était une notion nouvelle pour moi et plusieurs essais ont été nécessaires.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Tutoriels, documentation sur le protocole LDAP, discussions de la communauté du logiciel, puis tests de connexion avec un compte de test.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.it-connect.fr/comprendre-le-protocole-ldap-pour-les-debutants/" target="_blank" rel="noopener">IT-Connect : comprendre le protocole LDAP</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=nginx+reverse+proxy+https+tutoriel" target="_blank" rel="noopener">Vidéos sur le reverse proxy et le HTTPS (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.feistyduck.com/books/bulletproof-tls-and-pki/" target="_blank" rel="noopener">Bulletproof TLS and PKI (Ivan Ristić)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> VPN, bastion ou passerelle web : le VPN ouvre l'accès au réseau, la passerelle limite l'accès à une application, au prix d'un point de contrôle supplémentaire.</p>
+                    <p><strong>Limites de la solution :</strong> Mes certificats sont auto-signés et je n'ai pas mis en place de double authentification.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Pour une PME, j'imposerais le MFA, des certificats d'une autorité reconnue et la journalisation des accès, avec une revue régulière des comptes.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un accès distant sécurisé associe chiffrement, identité, moindre privilège et traçabilité.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'ajouterais le MFA et centraliserais les journaux d'accès dans le SIEM.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la création d'un tunnel au semestre 4 à la conception d'un accès complet pour des utilisateurs.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC32.05 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC32.05 | Collaborer en mode projet en français et en anglais
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai rédigé en anglais le code, les commentaires et le README de la SAÉ 3.02, lu des documentations officielles en anglais (Wazuh, Proxmox, Kubernetes) et préparé le TOEIC avec un objectif de niveau B2. Je travaille en binôme et en trinôme sur des projets en français.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>La documentation technique et les communautés sont majoritairement en anglais ; collaborer en anglais fait partie du métier.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Lecture quotidienne de documentation anglaise, outil personnel de révision avec feuille de route de B1 vers B2, entraînement au vocabulaire technique.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ets.org/toeic.html" target="_blank" rel="noopener">TOEIC : présentation officielle (ETS)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://kubernetes.io/docs/home/" target="_blank" rel="noopener">Documentation Kubernetes (anglais)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/" target="_blank" rel="noopener">Documentation Wazuh (anglais)</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Comprendre les nuances d'une documentation ou d'un message d'erreur rapidement, et produire un anglais précis à l'écrit.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'utilise la documentation comme source de vocabulaire et je relis mes écrits avant de les publier.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=technical+english+IT+vocabulary" target="_blank" rel="noopener">Vidéos de vocabulaire technique en anglais (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://elt.oup.com/" target="_blank" rel="noopener">English for IT (Oxford University Press)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/EnglishLearning/" target="_blank" rel="noopener">Communauté r/EnglishLearning</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Apprentissage par la lecture technique plutôt que par des cours généraux : plus efficace pour mon métier, moins pour l'oral.</p>
+                    <p><strong>Limites de la solution :</strong> Mon expression orale en anglais est moins entraînée que ma lecture.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je rédigerais mes comptes rendus d'incident en anglais pour des équipes internationales.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Je progresse plus vite quand l'anglais sert un projet réel.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je m'entraînerais à présenter un projet à l'oral en anglais.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la lecture d'une documentation en traduisant au semestre 2 à une lecture directe.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Résultat du TOEIC et usage de l'anglais pendant le stage de troisième année.</p>
+                </div>
+            </div>
+        </details>
     </div>
 </details>
 
@@ -2658,6 +3336,7 @@ Prod. VLAN30    Bloqué(sw)   Bloqué(FW)        Bloqué(FW)  Bloqué(FW)    Non
     <summary class="accordion-title">Administrer</summary>
     <div class="accordion-content">
 
+        <h3 class="niveau">Niveau 2 : Administrer un réseau (BUT2)</h3>
         <!-- AC21.01 -->
         <details class="accordion-subitem">
             <summary class="accordion-subtitle">
@@ -3108,6 +3787,216 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
             </div>
         </details>
 
+    
+        <h3 class="niveau niveau-new">Niveau 3 : Concevoir un réseau (UE 5.1 et 6.1)</h3>
+
+        <!-- AC31.01 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.01 | Concevoir un projet de réseau informatique d'une entreprise en intégrant les problématiques de haute disponibilité, de QoS, de sécurité et de supervision
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p><figure class="proof-img schema"><svg viewBox="0 0 720 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture du Cyber-Lab"><defs><marker id="ah3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6fa5"/></marker></defs><rect x="15" y="115" width="120" height="56" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="75.0" y="140.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">WAN</text><text x="75.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#44546f">Internet</text><rect x="190" y="100" width="130" height="86" rx="6" fill="#fff4e0" stroke="#c98a1a" stroke-width="1.4"/><text x="255.0" y="140.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">OPNsense</text><text x="255.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#44546f">pare-feu central</text><line x1="135" y1="143" x2="188" y2="143" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><rect x="390" y="18" width="300" height="96" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="402" y="34" text-anchor="start" font-size="12" font-weight="700" fill="#2d4a7a">vmbr1 : TP1</text><rect x="410" y="56" width="110" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="465.0" y="80.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Client Debian</text><rect x="545" y="56" width="125" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="607.5" y="80.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Serveur Ubuntu</text><rect x="390" y="172" width="300" height="96" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="402" y="188" text-anchor="start" font-size="12" font-weight="700" fill="#2d4a7a">vmbr2 : TP2</text><rect x="410" y="210" width="110" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="465.0" y="234.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Client Debian</text><rect x="545" y="210" width="125" height="40" rx="6" fill="#f0f4ff" stroke="#4a6fa5" stroke-width="1.4"/><text x="607.5" y="234.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">Serveur Ubuntu</text><line x1="320" y1="125" x2="388" y2="80" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><line x1="320" y1="160" x2="388" y2="215" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><rect x="150" y="225" width="215" height="62" rx="6" fill="#eef8f0" stroke="#3a8f4f" stroke-width="1.4"/><text x="257.5" y="253.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1d2f4d">vmbr0 : WAN et administration</text><text x="257.5" y="270.0" text-anchor="middle" font-size="10.5" fill="#44546f">VM Infra : Zabbix, Guacamole, portail</text><line x1="255" y1="186" x2="255" y2="223" stroke="#4a6fa5" stroke-width="1.8"  marker-end="url(#ah3)"/><text x="360" y="300" text-anchor="middle" font-size="11" fill="#44546f">Un seul pare-feu gère les communications ; chaque TP = un bridge, un client et un serveur</text></svg><figcaption>Architecture du Cyber-Lab (SAÉ 5.01). Schéma explicatif réalisé pour ce portfolio.</figcaption></figure>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai conçu l'architecture du Cyber-Lab de la SAÉ 5.01 : un hyperviseur Proxmox avec trois bridges (un pour le WAN et l'administration, un par TP), un pare-feu OPNsense unique qui gère toutes les communications, et une VM d'infrastructure qui héberge la supervision (Zabbix), l'accès distant (Guacamole) et un portail web. Chaque TP comprend un client Debian et un serveur Ubuntu, isolés des autres groupes.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Le sujet demandait de créer rapidement des environnements de TP isolés par groupe. Concevoir avant de déployer permet de décider d'où viennent l'isolation, la supervision et la sécurité, et de les justifier dans le dossier technique plutôt que de les empiler après coup.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Schéma d'architecture, plan d'adressage par bridge, choix d'un pare-feu central plutôt qu'un pare-feu par TP, rédaction du dossier technique en sept phases (conception, virtualisation, création du lab, automatisation, sécurité et isolation, supervision et documentation, tests et soutenance).</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://pve.proxmox.com/pve-docs/" target="_blank" rel="noopener">Proxmox VE : documentation officielle (réseau et ponts Linux)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.opnsense.org/" target="_blank" rel="noopener">OPNsense : documentation officielle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/definition-dune-architecture-de-passerelle-dinternets-securisee/" target="_blank" rel="noopener">ANSSI : Définition d'une architecture de passerelle Internet sécurisée</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Le sujet ne montrait qu'un seul TP dans ses schémas alors que mon lab en comptait deux : il a fallu généraliser l'architecture pour qu'elle supporte plusieurs TP sans réécrire les règles.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai raisonné par gabarit : un TP est un bridge, une plage d'adresses et deux VM, ce qui permet d'en ajouter d'autres sans changer la logique du pare-feu.</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://dataintensive.net/" target="_blank" rel="noopener">Designing Data-Intensive Applications (Martin Kleppmann) : fiabilité et disponibilité</a></li><li><span class="rk rk-l">Livre</span><a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">Site Reliability Engineering (Google), lecture gratuite</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@LearnLinuxTV/search?query=proxmox" target="_blank" rel="noopener">Vidéos Proxmox sur la chaîne Learn Linux TV (recherche ciblée)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> J'ai comparé un pare-feu par TP et un pare-feu central : le second est plus simple à superviser et à auditer, mais il devient un point unique de défaillance.</p>
+                    <p><strong>Limites de la solution :</strong> La haute disponibilité n'est pas traitée : un seul hôte Proxmox et un seul pare-feu. La QoS n'a pas de raison d'être dans ce lab, mais elle serait nécessaire sur un réseau de production.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Dans une petite structure, je proposerais deux hôtes en cluster et un pare-feu en haute disponibilité, en gardant le même découpage en zones.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Une bonne conception se juge à ce qu'elle permet d'ajouter sans tout refaire, et à ce qu'on sait dire de ses limites.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je dimensionnerais d'emblée la sauvegarde des templates et un second hôte, et je chiffrerais le coût de la panne de l'hôte unique.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Au semestre 4 je configurais une architecture donnée ; au semestre 5 je la conçois et j'en discute les compromis.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC31.02 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.02 | Réaliser la documentation technique de ce projet
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai rédigé le dossier technique de la SAÉ 5.01, les compléments sur l'installation de la pile Wazuh (versions, réglages, sauvegarde des configurations), les fiches de preuves des TD Kubernetes et les documents d'adressage et d'exploitation du site réseau géré sous Git.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une infrastructure non documentée ne se maintient pas et ne se transmet pas. Au stage, j'avais vu qu'une documentation claire permet à l'équipe de reprendre un déploiement.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Plan reprenant les phases du sujet, captures commentées, commandes reproductibles, tableau des adresses, fichiers Markdown versionnés avec le code (Adressage.md, Exploitation.md).</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://diataxis.fr/" target="_blank" rel="noopener">Diátaxis : cadre de structuration d'une documentation technique</a></li><li><span class="rk rk-d">Documentation</span><a href="https://git-scm.com/book/fr/v2" target="_blank" rel="noopener">Pro Git, version française gratuite</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.gitlab.com/ee/user/markdown.html" target="_blank" rel="noopener">Documentation GitLab : Markdown</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Documenter en fin de projet fait oublier des étapes ; j'ai aussi dû distinguer ce qui était réellement fait de ce qui était prévu, notamment pour l'automatisation.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai pris des notes datées au fil des installations et relu le dossier avec la grille du sujet pour repérer ce qui manquait.</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://developers.google.com/tech-writing" target="_blank" rel="noopener">Google : cours gratuit de rédaction technique</a></li><li><span class="rk rk-l">Livre</span><a href="https://docsfordevelopers.com/" target="_blank" rel="noopener">Docs for Developers (Jared Bhatti et coll.)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=documentation+technique+informatique+bonnes+pratiques" target="_blank" rel="noopener">Vidéos sur la documentation technique (recherche YouTube)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Documentation unique en fin de projet ou notes au fil de l'eau : la seconde est plus fiable mais coûte du temps à chaque étape.</p>
+                    <p><strong>Limites de la solution :</strong> Un document statique devient faux dès que la configuration change ; mes dossiers ne sont pas tous versionnés ni relus par un tiers.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, la documentation d'exploitation sert de base à une procédure de reprise : j'y mettrais l'état, les accès (gérés hors document), les sauvegardes et les contacts.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>La documentation fait partie de la solution et se prépare dès la conception.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je ferais relire chaque dossier par une personne qui n'a pas participé, et je le garderais dans le même dépôt que les configurations.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la capture sans légende du semestre 2 à une documentation structurée, reproductible et versionnée.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC31.03 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.03 | Réaliser une maquette de démonstration du projet
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai réalisé trois maquettes fonctionnelles : le Cyber-Lab (deux TP complets avec client et serveur), la maquette de supervision de sécurité (SIEM Wazuh, cibles Ubuntu et Windows) et un POC Wi-Fi (deux bornes Cisco, VLAN, portail captif invité).</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Une maquette valide les choix avant la mise en production et fournit une démonstration concrète à la soutenance.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Virtualisation Proxmox (templates puis clones), VMware avec Proxmox imbriqué pour le SIEM, VM Void Linux comme routeur du POC Wi-Fi, tests documentés pour chaque fonction.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://pve.proxmox.com/pve-docs/chapter-qm.html" target="_blank" rel="noopener">Proxmox VE : templates et clones</a></li><li><span class="rk rk-d">Documentation</span><a href="https://documentation.wazuh.com/current/installation-guide/index.html" target="_blank" rel="noopener">Wazuh : guide d'installation</a></li><li><span class="rk rk-d">Documentation</span><a href="https://docs.voidlinux.org/" target="_blank" rel="noopener">Documentation officielle de Void Linux</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Sans KVM dans le Proxmox imbriqué, plusieurs services ont refusé de démarrer ; la maquette du Cyber-Lab dépendait d'un portail web d'abord simulé.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Changement du type de processeur de la VM et délais de démarrage adaptés pour le SIEM ; remplacement du portail simulé par une vraie page reliée aux actions réelles.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/@NetworkChuck/search?query=home+lab" target="_blank" rel="noopener">Vidéos de laboratoire virtuel sur la chaîne NetworkChuck (recherche ciblée)</a></li><li><span class="rk rk-f">Forum</span><a href="https://forum.proxmox.com/" target="_blank" rel="noopener">Forum Proxmox</a></li><li><span class="rk rk-l">Livre</span><a href="https://git-scm.com/book/fr/v2/Les-bases-de-Git-Travailler-avec-des-d%C3%A9p%C3%B4ts-distants" target="_blank" rel="noopener">Pro Git : travailler avec des dépôts distants</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Maquette virtuelle ou matériel réel : la virtualisation est rapide et réversible, mais cache les contraintes de performance et de radio.</p>
+                    <p><strong>Limites de la solution :</strong> La maquette imbriquée n'a pas les performances d'une production ; les résultats de charge ne sont pas transposables.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> Je présenterais toujours une maquette avec ses écarts connus par rapport à la cible, pour que le client n'en déduise pas des performances fausses.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Une maquette utile est celle dont on connaît les différences avec la réalité.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je prévoirais dès le début un test de charge minimal et un environnement de secours pour les démonstrations.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Je passe de maquettes qui marchent à des maquettes dont je maîtrise les limites.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC31.04 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.04 | Défendre/argumenter un projet
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Travail engagé au semestre 5, à compléter au semestre 6 (stage à partir du 22 février 2027, SAÉ 6.Cyber.01).</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai préparé l'oral de la Mission 02 « Le site qui passe à la télévision » (verdict argumenté, hypothèses, chronologie du pic de charge, décision) en binôme, ainsi que la soutenance de la SAÉ 5.01. J'ai déjà soutenu mon rapport de stage de deuxième année devant un jury.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Défendre un choix technique devant des non-spécialistes demande de passer de la configuration à l'argument : pourquoi cette solution, avec quelles limites.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Plan « verdict, hypothèses, preuves, décision », script oral chronométré, diaporama court, liste de questions probables du jury.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.univ-lille.fr/" target="_blank" rel="noopener">Fiche méthode : l'argumentation orale (Université de Lille)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.barbaraminto.com/" target="_blank" rel="noopener">The Pyramid Principle (Barbara Minto)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.abg.asso.fr/" target="_blank" rel="noopener">Guide de présentation orale : ABG (association Bernard Gregory)</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Tenir dans un format très court (2 minutes pour la mission) en gardant les chiffres qui justifient la décision.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai hiérarchisé : un verdict dès la première phrase, puis les trois preuves les plus fortes, le reste en réserve pour les questions.</p>
+                    <ul class="res"><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=présentation+orale+efficace+structure" target="_blank" rel="noopener">Vidéos sur les présentations efficaces (recherche YouTube)</a></li><li><span class="rk rk-l">Livre</span><a href="https://www.presentationzen.com/" target="_blank" rel="noopener">Présenter pour convaincre (Garr Reynolds : Presentation Zen)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.youtube.com/results?search_query=conseils+soutenance+orale+BUT" target="_blank" rel="noopener">Forum de conseils de soutenance (recherche)</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Un oral écrit mot à mot est sûr mais rigide ; un oral guidé par des mots-clés est plus naturel mais demande davantage d'entraînement.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas encore défendu un projet devant un client réel ni répondu à des objections budgétaires.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je formulerais la décision avec son coût, son risque et son alternative, pour qu'un responsable puisse trancher.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Un bon argumentaire commence par la décision, pas par l'historique du travail.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je m'entraînerais devant quelqu'un qui joue les objections plutôt que seul.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Du récit chronologique du semestre 2 à un argumentaire structuré autour d'une décision.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Soutenance de la SAÉ 5.01, puis soutenance du stage de troisième année et jury du portfolio (échange de 10 minutes) le 22 juin 2027.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC31.05 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.05 | Communiquer avec les acteurs du projet
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>J'ai travaillé en binôme (Mission Kubernetes) et en trinôme (dossier d'exploitation sous Git) avec une répartition explicite : un équipement ou une partie par personne, une procédure commune et un point d'assemblage. J'ai aussi échangé avec les enseignants pour clarifier les attendus.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Un projet réseau engage plusieurs personnes sur les mêmes équipements : sans règles de communication, les configurations se contredisent.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Répartition par équipement, conventions de nommage et d'adressage partagées, échanges réguliers, dépôt GitLab comme référence commune.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://docs.gitlab.com/ee/user/project/issues/" target="_blank" rel="noopener">GitLab : tickets et tableaux</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.atlassian.com/team-playbook" target="_blank" rel="noopener">Atlassian Team Playbook</a></li><li><span class="rk rk-d">Documentation</span><a href="https://scrumguides.org/" target="_blank" rel="noopener">Le Guide Scrum</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>Quand les parties dépendent les unes des autres, un retard d'un membre bloque les autres ; il faut s'accorder sur les interfaces avant de configurer.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>Nous avons fixé le plan d'adressage et les noms d'abord, puis chacun a configuré sa partie.</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://itrevolution.com/product/the-phoenix-project/" target="_blank" rel="noopener">The Phoenix Project (Gene Kim et coll.)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=travail+en+équipe+projet+informatique+agile" target="_blank" rel="noopener">Vidéos sur le travail d'équipe agile (recherche YouTube)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/sysadmin/" target="_blank" rel="noopener">Communauté r/sysadmin</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Réunions régulières ou communication asynchrone par dépôt et tickets : la seconde laisse des traces et convient mieux à des emplois du temps différents.</p>
+                    <p><strong>Limites de la solution :</strong> Nos échanges restent informels : pas de compte rendu systématique, pas de suivi des décisions.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, je tiendrais un journal des décisions partagé avec les acteurs, y compris non techniques.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>Les accords sur les interfaces comptent plus que la qualité de chaque partie.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>J'écrirais un court compte rendu après chaque point d'équipe.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>De la répartition de tâches du semestre 3 à une coordination par conventions et dépôt partagé.</p>
+                </div>
+            </div>
+        </details>
+
+        <!-- AC31.06 -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">
+                AC31.06 | Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais
+            </summary>
+            <div class="accordion-content">
+                <p class="statut"><strong>Statut :</strong> Preuves du semestre 5 ; compléments prévus au semestre 6.</p>
+                <div class="reflexion">
+                    <p class="rlabel">Ce que j'ai fait</p>
+                    <p>La SAÉ 5.01 est découpée en sept phases notées sur 100 points. J'ai séquencé le travail (conception, virtualisation, création du lab, automatisation, sécurité, supervision, tests) et suivi l'avancement pour chaque phase. En parallèle, la SAÉ 5.02 impose des versions (tags v1 et v2) à des échéances.</p>
+                    <p class="rlabel">Pourquoi je l'ai fait</p>
+                    <p>Respecter les délais passe par une vision des dépendances : on ne peut pas automatiser un lab qui n'existe pas encore.</p>
+                    <p class="rlabel">Comment je l'ai fait (méthode, outils, ressources)</p>
+                    <p>Liste des phases avec échéances, priorité à ce qui bloque les autres, validation de chaque phase avant la suivante, tags Git pour figer les versions.</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.atlassian.com/agile/kanban" target="_blank" rel="noopener">Atlassian : guide du Kanban</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.pmi.org/" target="_blank" rel="noopener">Gestion de projet : méthode du chemin critique (PMI)</a></li><li><span class="rk rk-d">Documentation</span><a href="https://semver.org/lang/fr/" target="_blank" rel="noopener">Versionnage sémantique</a></li></ul>
+                    <p class="rlabel">Mes difficultés</p>
+                    <p>L'automatisation, phase la plus risquée, est arrivée tard et ma première installation de l'outil a échoué (connexion réseau instable), ce qui a retardé la suite.</p>
+                    <p class="rlabel">Comment j'ai résolu ces difficultés (ressources utilisées)</p>
+                    <p>J'ai changé d'outil d'automatisation et converti directement les quatre VM d'origine en templates pour gagner du temps.</p>
+                    <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://gettingthingsdone.com/" target="_blank" rel="noopener">Getting Things Done (David Allen)</a></li><li><span class="rk rk-v">Vidéo</span><a href="https://www.youtube.com/results?search_query=planification+projet+informatique+chemin+critique" target="_blank" rel="noopener">Vidéos sur la planification de projet (recherche YouTube)</a></li><li><span class="rk rk-f">Forum</span><a href="https://www.reddit.com/r/projectmanagement/" target="_blank" rel="noopener">Communauté r/projectmanagement</a></li></ul>
+                    <p class="rlabel">Analyse critique (niveau BUT3)</p>
+                    <p><strong>Méthodes comparées :</strong> Planning par phases du sujet ou par risques : le second m'aurait fait traiter l'automatisation plus tôt.</p>
+                    <p><strong>Limites de la solution :</strong> Je n'ai pas chiffré mes charges de travail : les délais se tiennent à l'effort, pas à l'estimation.</p>
+                    <p><strong>Transposition en contexte professionnel :</strong> En entreprise, j'estimerais chaque phase en jours, avec une marge pour les imprévus d'installation, et je présenterais le chemin critique.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p>
+                    <p>La phase la plus incertaine se traite en premier, même si elle est moins confortable.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p>
+                    <p>Je ferais un essai d'installation de l'automatisation dès la première semaine.</p>
+                    <p class="rlabel">Ma progression</p>
+                    <p>Je passe d'un suivi des tâches à une gestion par risques.</p>
+                    <p class="rlabel">Suite prévue au semestre 6</p>
+                    <p>Bilan des délais de la SAÉ 5.01 et gestion du calendrier de stage au semestre 6.</p>
+                </div>
+            </div>
+        </details>
     </div>
 </details>
 
@@ -3117,7 +4006,22 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
 <details class="accordion-item">
     <summary class="accordion-title">Soft skills</summary>
     <div class="accordion-content">
-        <p class="note">Compétences transversales mobilisées dans les SAÉ, le stage et mon projet actuel. Chacune est analysée avec la même grille que les apprentissages critiques : situation, actions, résultat, difficultés, apprentissage et axe d'amélioration.</p>
+        <p class="note">Compétences transversales mobilisées dans les SAÉ, le stage et mon projet actuel. Chacune est analysée avec la même grille que les apprentissages critiques (situation, actions, résultat, difficultés, apprentissage, prise de recul de niveau BUT3 et axe d'amélioration) et reliée aux composantes essentielles du référentiel.</p>
+        <table class="surface">
+            <caption>Correspondance entre mes soft skills et les composantes essentielles du référentiel (parcours Cybersécurité)</caption>
+            <thead><tr><th>Soft skill</th><th>Composantes essentielles associées</th></tr></thead>
+            <tbody>
+            <tr><td>Travail en équipe et coordination</td><td>Sécuriser : en travaillant en équipe. Surveiller : en s'intégrant dans une équipe.</td></tr>
+            <tr><td>Communication écrite et orale</td><td>Connecter : en communiquant avec le client et les acteurs, parfois en anglais. Programmer : en documentant le travail réalisé.</td></tr>
+            <tr><td>Autonomie et auto-formation</td><td>Administrer : en assurant une veille technologique. Surveiller : en assurant une veille permanente. Sécuriser : en intégrant les dernières technologies.</td></tr>
+            <tr><td>Organisation, gestion du temps et des priorités</td><td>Administrer : en respectant les règles métiers. Surveiller : en automatisant des tâches.</td></tr>
+            <tr><td>Rigueur et résolution méthodique de problèmes</td><td>Administrer : en utilisant une approche rigoureuse pour la résolution des dysfonctionnements. Connecter : en faisant preuve d'une démarche scientifique.</td></tr>
+            <tr><td>Adaptabilité et sens du service</td><td>Programmer : en étant à l'écoute des besoins du client. Sécuriser : en visant un juste compromis entre sécurité et contraintes d'utilisation.</td></tr>
+            <tr><td>Éthique, confidentialité et responsabilité</td><td>Sécuriser : en respectant les normes et le cadre juridique, en sensibilisant les utilisateurs. Surveiller : en veillant à la conformité des obligations du système d'information.</td></tr>
+            <tr><td>Identité professionnelle et insertion</td><td>Finalité du portfolio : construire progressivement son identité professionnelle et valoriser ses compétences dans une logique d'insertion.</td></tr>
+            </tbody>
+        </table>
+
 
         <!-- Soft skill : Travail en équipe et coordination -->
         <details class="accordion-subitem">
@@ -3133,6 +4037,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>L'infrastructure commune a été validée par un tableau de tests de conformité, et les spécialisations ont pu être démontrées sur une base stable.</p>
                     <p class="rlabel">Mes difficultés</p><p>Une erreur dans la configuration OSPF ou dans une ACL bloquait les tests de toutes les spécialisations. Nous validions trop tard et sans plan de test commun.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Qu'une spécialisation individuelle dépend de la qualité du socle commun, et qu'un ordre de déploiement explicite évite de chercher une panne dans la mauvaise couche.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Coordination par répartition des équipements, ou par rôles (chef de projet, intégrateur) : la répartition est simple, les rôles évitent que personne ne tienne l'ensemble.</p><p><strong>Limites :</strong> Nos échanges restent informels et sans revue croisée des configurations ; l'équipe dépend de quelques personnes.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, j'instaurerais des revues de configuration à deux, un journal de décisions et un point d'équipe court et régulier.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je définirais dès le début les interfaces entre spécialisations et un plan de test partagé, avec un responsable pour chaque couche.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.atlassian.com/team-playbook" target="_blank" rel="noopener">Atlassian Team Playbook – pratiques de travail en équipe</a></li><li><span class="rk rk-d">Documentation</span><a href="https://scrumguides.org/" target="_blank" rel="noopener">Le Guide Scrum</a></li><li><span class="rk rk-l">Livre</span><a href="https://git-scm.com/book/fr/v2" target="_blank" rel="noopener">Pro Git, version française gratuite</a></li><li><span class="rk rk-l">Livre</span><a href="https://itrevolution.com/product/the-phoenix-project/" target="_blank" rel="noopener">The Phoenix Project (Gene Kim, Kevin Behr, George Spafford)</a></li></ul>
@@ -3150,6 +4055,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Des documents que d'autres peuvent rejouer, et une documentation de stage transmissible à l'équipe du service informatique.</p>
                     <p class="rlabel">Mes difficultés</p><p>Trouver le terme technique exact, en français comme en anglais, et adapter le niveau de détail au lecteur sans le noyer ni lui laisser des zones floues.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Qu'une documentation claire fait partie du travail technique : elle évite à un collègue, ou à moi-même plus tard, de relire tout le code ou toutes les configurations.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Document long unique ou documentation modulaire par public : la seconde coûte plus à maintenir mais sert mieux chaque lecteur.</p><p><strong>Limites :</strong> Je n'ai pas mesuré si mes documents sont compris par des non-spécialistes.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, j'adapterais le niveau de détail au destinataire (technicien, responsable, utilisateur) et je ferais valider les documents sensibles.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je ferais relire chaque document par une personne extérieure au projet avant le rendu, et je suivrais un plan de documentation distinguant tutoriel, guide pratique, référence et explication.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://developers.google.com/tech-writing" target="_blank" rel="noopener">Google – cours gratuit de rédaction technique</a></li><li><span class="rk rk-d">Documentation</span><a href="https://diataxis.fr/" target="_blank" rel="noopener">Diátaxis – cadre de structuration d'une documentation</a></li><li><span class="rk rk-d">Documentation</span><a href="https://peps.python.org/pep-0257/" target="_blank" rel="noopener">PEP 257 – conventions de docstrings</a></li></ul>
@@ -3167,6 +4073,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Les blocages techniques rencontrés en SAÉ ont été résolus à partir de sources primaires, ce qui est visible dans les ressources citées pour chaque apprentissage critique.</p>
                     <p class="rlabel">Mes difficultés</p><p>Choisir parmi une offre de ressources très abondante et vérifier la fiabilité d'une source avant de l'appliquer.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Que la documentation officielle et les RFC sont plus fiables et plus durables que les tutoriels isolés, et que pratiquer sur un projet personnel fixe les notions mieux qu'une lecture.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Formation par tutoriels ou par documentation officielle et projet : la seconde est plus lente au début mais plus durable.</p><p><strong>Limites :</strong> Ma veille est déclenchée par les projets, pas planifiée ; je risque de passer à côté de sujets hors programme.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, je réserverais un temps de veille hebdomadaire et je partagerais mes notes avec l'équipe.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je planifierais une veille hebdomadaire courte avec des notes datées, plutôt que d'apprendre uniquement en réaction à un blocage.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-o">Outil</span><a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank" rel="noopener">Learning How to Learn – cours gratuit (Coursera)</a></li><li><span class="rk rk-o">Outil</span><a href="https://roadmap.sh/" target="_blank" rel="noopener">roadmap.sh – parcours d'apprentissage par métier</a></li><li><span class="rk rk-o">Outil</span><a href="https://tryhackme.com/path/outline/presecurity" target="_blank" rel="noopener">TryHackMe – parcours Pre-Security</a></li><li><span class="rk rk-o">Outil</span><a href="https://secnumacademie.gouv.fr/" target="_blank" rel="noopener">SecNumacadémie – MOOC de l'ANSSI</a></li></ul>
@@ -3184,6 +4091,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Des rendus remis dans les délais, avec une phase de validation prévue avant l'échéance.</p>
                     <p class="rlabel">Mes difficultés</p><p>Sur un projet à sept phases, la phase la plus technique (l'automatisation) arrive tard dans la chronologie, alors que la rédaction est plus facile à avancer. Il faut résister à la tentation de commencer par le plus confortable.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Qu'un planning se pilote par les dépendances et les risques, pas par l'envie ou la facilité.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Planification par phases ou par risques : la seconde m'aurait fait traiter plus tôt les points incertains (installation, automatisation).</p><p><strong>Limites :</strong> Je n'estime pas mes charges en jours et je tiens les délais à l'effort.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, je présenterais un chemin critique, des marges et un point d'avancement régulier au responsable.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>J'identifierais dès la première semaine la phase la plus risquée du projet et je lui réserverais un créneau protégé avec une date de point d'étape.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://gettingthingsdone.com/" target="_blank" rel="noopener">Getting Things Done – méthode d'organisation personnelle</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.atlassian.com/agile/kanban" target="_blank" rel="noopener">Atlassian – guide du Kanban</a></li><li><span class="rk rk-o">Outil</span><a href="https://trello.com/" target="_blank" rel="noopener">Trello – tableaux de suivi de tâches</a></li></ul>
@@ -3201,6 +4109,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Les blocages ont été résolus à la cause réelle plutôt que contournés, et les résultats sont traçables (tableaux de tests, captures de vérification).</p>
                     <p class="rlabel">Mes difficultés</p><p>Une cause située dans la configuration de l'environnement et non dans mon code est plus difficile à imaginer quand on est concentré sur son propre travail.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Que dans une panne, l'erreur est souvent hors de l'endroit où l'on regarde, et qu'une validation incrémentale réduit fortement le périmètre de recherche.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Essai-erreur ou diagnostic par hypothèses ordonnées : le second réduit le périmètre de recherche mais demande de la discipline.</p><p><strong>Limites :</strong> Je n'ai pas de carnet de bord systématique de mes essais, ce qui m'oblige parfois à refaire un diagnostic.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, je consignerais chaque incident avec cause, correction et prévention, pour alimenter une base de connaissances.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je rédigerais un plan de test avant le déploiement (préconditions, action, résultat attendu, résultat obtenu, statut) et je tiendrais un carnet de bord de mes essais.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-l">Livre</span><a href="https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/" target="_blank" rel="noopener">The Pragmatic Programmer (David Thomas, Andrew Hunt)</a></li><li><span class="rk rk-l">Livre</span><a href="https://sre.google/sre-book/effective-troubleshooting/" target="_blank" rel="noopener">Google SRE Book – chapitre Effective Troubleshooting</a></li><li><span class="rk rk-o">Outil</span><a href="https://www.shellcheck.net/" target="_blank" rel="noopener">ShellCheck – analyse statique des scripts Bash</a></li></ul>
@@ -3218,6 +4127,7 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Un environnement de test sécurisé livré et documenté, et une vingtaine de bornes Wi-Fi installées dans les bâtiments.</p>
                     <p class="rlabel">Mes difficultés</p><p>S'approprier rapidement un outil professionnel très différent de ceux des TP (interface, politiques nommées, journaux détaillés) tout en respectant les délais et les contraintes d'un service public.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Qu'un contexte professionnel impose des contraintes absentes des simulations (physiques, budgétaires, réglementaires) et qu'une solution n'a de valeur que si l'équipe peut la reprendre grâce à la documentation.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Adapter l'outil à l'utilisateur ou former l'utilisateur à l'outil : le choix dépend de la fréquence d'usage et du coût de formation.</p><p><strong>Limites :</strong> Mon expérience de collectivité porte sur un stage de neuf semaines : je connais peu les contraintes sur le long terme (marchés publics, budgets annuels).</p><p><strong>Transposition en contexte professionnel :</strong> Dans une autre structure, je commencerais par comprendre les contraintes (budget, réglementation, équipe) avant de proposer une solution.</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je demanderais plus tôt un retour du tuteur sur le format de la documentation, afin d'ajuster le niveau de détail aux habitudes de l'équipe.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://documentation.stormshield.eu/" target="_blank" rel="noopener">Documentation Stormshield</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/guide-dhygiene-informatique/" target="_blank" rel="noopener">ANSSI – Guide d'hygiène informatique</a></li><li><span class="rk rk-d">Documentation</span><a href="https://github.com/immense/Remotely" target="_blank" rel="noopener">Remotely – dépôt du projet open source</a></li></ul>
@@ -3235,12 +4145,32 @@ GPO Restrictions_AdminPCs   → restreint la connexion locale aux membres de 10_
                     <p class="rlabel">Résultat</p><p>Une pratique des outils offensifs orientée vers la défense, avec des contre-mesures associées à chaque faille identifiée.</p>
                     <p class="rlabel">Mes difficultés</p><p>Rester rigoureux sur le périmètre autorisé et sur la protection des informations d'identification apparaissant dans des captures ou des rapports.</p>
                     <p class="rlabel">Ce que j'en ai appris</p><p>Que la compétence technique s'accompagne d'une responsabilité : périmètre, autorisation écrite, confidentialité et conformité (ANSSI, RGPD) font partie du métier.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Conformité minimale ou démarche de sécurité responsable : la seconde protège aussi quand la règle n'existe pas encore.</p><p><strong>Limites :</strong> Je n'ai pas encore manipulé de données personnelles à grande échelle ni signé de clause de confidentialité détaillée.</p><p><strong>Transposition en contexte professionnel :</strong> En entreprise, je ferais valider par écrit le périmètre de toute action sensible, et je limiterais l'accès aux données au strict nécessaire (RGPD).</p>
                     <p class="rlabel">Ce que je ferais autrement</p><p>Je formaliserais une vérification avant toute diffusion : masquer les identifiants et adresses sensibles dans les captures, puis relire le rapport avec cette seule grille.</p>
                     <p class="rlabel">Ressources pour progresser</p>
                     <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank" rel="noopener">CNIL – RGPD, de quoi parle-t-on</a></li><li><span class="rk rk-d">Documentation</span><a href="http://www.pentest-standard.org/index.php/Main_Page" target="_blank" rel="noopener">PTES – cadre et règles d'engagement d'un test d'intrusion</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/guide/guide-dhygiene-informatique/" target="_blank" rel="noopener">ANSSI – Guide d'hygiène informatique</a></li></ul>
                 </div>
             </div>
         </details>
+
+        <!-- Soft skill : Identité professionnelle et insertion -->
+        <details class="accordion-subitem">
+            <summary class="accordion-subtitle">Soft skill | Identité professionnelle et insertion</summary>
+            <div class="accordion-content">
+                <div class="reflexion">
+                    <p class="rlabel">Situation</p><p>Troisième année de BUT Réseaux et Télécommunications, parcours Cybersécurité : stage de semestre 6 à partir du 22 février 2027, soutenance du portfolio le 22 juin 2027 et réflexion sur la poursuite d'études (master ou école d'ingénieur).</p>
+                    <p class="rlabel">Ce que j'ai fait</p><p>J'ai construit ce portfolio comme un outil de démarche réflexive plutôt que comme un site vitrine : chaque apprentissage critique est analysé, avec ses limites et sa transposition professionnelle. J'ai tenu un CV à jour, des projets personnels (console Blue Team, outil d'anglais) et préparé le TOEIC.</p>
+                    <p class="rlabel">Résultat</p><p>Un portfolio qui relie mes projets aux compétences du référentiel, utilisable pour un entretien de stage ou de poursuite d'études.</p>
+                    <p class="rlabel">Mes difficultés</p><p>Choisir quoi montrer : sélectionner des traces pertinentes plutôt que de déposer des rapports complets, et rester honnête sur ce qui n'est pas encore acquis.</p>
+                    <p class="rlabel">Ce que j'en ai appris</p><p>Se connaître professionnellement, c'est pouvoir dire ses points forts, ses axes de progrès et ce qu'on cherche.</p>
+                    <p class="rlabel">Prise de recul (niveau BUT3)</p><p><strong>Méthodes comparées :</strong> Poursuite en master ou en école d'ingénieur : le choix dépend du projet, du rythme et du contenu cyber recherché.</p><p><strong>Limites :</strong> Mon expérience professionnelle se limite à un stage de neuf semaines : mes préférences de métier restent à confirmer.</p><p><strong>Transposition en contexte professionnel :</strong> En entretien, je présenterais deux projets précis, ce que j'y ai appris et ce que j'y ferais autrement.</p>
+                    <p class="rlabel">Ce que je ferais autrement</p><p>Je demanderais plus tôt un retour d'un professionnel sur mon portfolio et mon CV.</p>
+                    <p class="rlabel">Ressources pour progresser</p>
+                    <ul class="res"><li><span class="rk rk-d">Documentation</span><a href="https://www.ssi.gouv.fr/" target="_blank" rel="noopener">ANSSI : métiers de la cybersécurité</a></li><li><span class="rk rk-d">Documentation</span><a href="https://www.onisep.fr/" target="_blank" rel="noopener">Onisep : métiers de l'informatique et du numérique</a></li><li><span class="rk rk-o">Outil</span><a href="https://www.apec.fr/" target="_blank" rel="noopener">APEC : conseils pour le CV et l'entretien</a></li></ul>
+                </div>
+            </div>
+        </details>
+
 
     </div>
 </details>
