@@ -9,11 +9,12 @@ Site statique (HTML et CSS, aucune dépendance à installer).
 
 ## Fichiers
 - `index.html` : accueil
-- `cv.html` : CV (utilise `style.css`)
-- `competences.html` : partie réflexive par apprentissage critique et soft skills (utilise `styles.css`)
+- `cv.html` : CV
+- `competences.html` : partie réflexive par apprentissage critique et soft skills 
+- `stage.html` : stage détaillé, avec le grand projet (utilise `styles.css` et le dossier `images/`)
 - `images/` : figures de la page stage (photos et captures de configuration)
-- `hobbies.html`, `mentions.html` : pages autonomes (style intégré)
-- `styles.css` : feuille de style commune, couleurs et polices modifiables dans la section `:root` et stage      détaillé, avec le grand projet 
+- `hobbies.html`, `mentions.html` : hobbies et mentions légales
+- `styles.css` : **unique** feuille de style du site. Aucun CSS dans les fichiers HTML : tout est dans ce fichier, organisé en sections (une par page, repérée par la classe de `<body>`)
 
 ## À mettre à jour plus tard
 - `index.html` : année d'étude, objectif
