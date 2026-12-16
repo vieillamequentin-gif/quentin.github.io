@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>CV &mdash; Quentin Vieillame</title>
 <link rel="stylesheet" href="styles.css">
+<title>CV &mdash; Quentin Vieillame</title>
 </head>
-<body class="pt58">
+<body class="page-cv pt58">
 <nav><a href="index.html" class="logo">Q<span>.</span>V</a><ul><li><a href="index.html">Accueil</a></li><li><a href="cv.html" class="active">CV</a></li><li><a href="competences.html">Comp&eacute;tences</a></li><li><a href="stage.html">Stage</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="mentions.html">Mentions l&eacute;gales</a></li></ul><button class="burger" onclick="document.getElementById('mob').classList.toggle('open')">&#9776;</button></nav><div class="mob" id="mob"><a href="index.html">Accueil</a><a href="cv.html" class="active">CV</a><a href="competences.html">Comp&eacute;tences</a><a href="stage.html">Stage</a><a href="hobbies.html">Hobbies</a><a href="mentions.html">Mentions l&eacute;gales</a></div>
 
 <div class="ph"><div class="wrap">
@@ -29,7 +29,7 @@
 
     <div class="cv-block">
       <h3>Contact</h3>
-      <ul style="list-style:none;font-size:.82rem;color:var(--mu);line-height:1.9;">
+      <ul class="u-cv-01">
         <li>IUT de B&eacute;thune</li>
         <li>B&eacute;thune, Pas-de-Calais</li>
         <li>BUT R&amp;T &mdash; 3&egrave;me ann&eacute;e</li>
@@ -38,20 +38,14 @@
 
     <div class="cv-block">
       <h3>Comp&eacute;tences techniques</h3>
-      <div class="skill-row">
-        <div class="skill-item"><div class="skill-name"><span>Cisco IOS / ASA</span><span>90%</span></div><div class="skill-bar"><span style="width:90%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>Linux (Debian/Ubuntu)</span><span>80%</span></div><div class="skill-bar"><span style="width:80%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>Python</span><span>75%</span></div><div class="skill-bar"><span style="width:75%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>Windows Server 2022</span><span>78%</span></div><div class="skill-bar"><span style="width:78%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>Active Directory</span><span>72%</span></div><div class="skill-bar"><span style="width:72%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>PostgreSQL</span><span>68%</span></div><div class="skill-bar"><span style="width:68%"></span></div></div>
-        <div class="skill-item"><div class="skill-name"><span>Docker</span><span>65%</span></div><div class="skill-bar"><span style="width:65%"></span></div></div>
+      <div class="tag-row">
+        <span class="tag">Cisco IOS / ASA</span><span class="tag">Stormshield</span><span class="tag">Linux (Debian, Ubuntu)</span><span class="tag">Windows Server / Active Directory</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Proxmox</span><span class="tag">OPNsense / pfSense</span><span class="tag">Wazuh (SIEM)</span><span class="tag">Zabbix</span><span class="tag">Kubernetes (KIND)</span>
       </div>
     </div>
 
     <div class="cv-block">
       <h3>Langues</h3>
-      <ul style="list-style:none;font-size:.82rem;color:var(--mu);line-height:2;">
+      <ul class="u-cv-09">
         <li>Fran&ccedil;ais &mdash; <em>langue maternelle</em></li>
         <li>Anglais &mdash; <em>technique (B1-B2)</em></li>
       </ul>
@@ -69,30 +63,55 @@
   <!-- COL DROITE -->
   <main>
     <div class="cv-block">
-      <h3 style="font-family:var(--fh);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);border-bottom:1px solid var(--bd);padding-bottom:.4rem;margin-bottom:.9rem;">Formation</h3>
+      <h3 class="u-cv-10">Formation</h3>
       <div class="exp-item">
         <div class="exp-date">2024 &mdash; 2027</div>
         <h4>BUT R&eacute;seaux &amp; T&eacute;l&eacute;communications</h4>
         <div class="exp-sub">IUT de B&eacute;thune &mdash; Sp&eacute;cialisation Cybers&eacute;curit&eacute;</div>
-        <p>Formation en 3 ans alternant cours th&eacute;oriques et SAE (projets professionnalisants). 2&egrave;me ann&eacute;e ax&eacute;e sur la cybers&eacute;curit&eacute; ; 3&egrave;me ann&eacute;e en cours&nbsp;: configuration de pare-feux, s&eacute;curisation de SI, d&eacute;veloppement d&rsquo;applications r&eacute;seau.</p>
+        <p>Formation en 3 ans alternant cours th&eacute;oriques et SAE (projets professionnalisants). 2&egrave;me ann&eacute;e ax&eacute;e sur la cybers&eacute;curit&eacute; ; 3&egrave;me ann&eacute;e en cours (parcours Cybers&eacute;curit&eacute;)&nbsp;: architectures s&eacute;curis&eacute;es, supervision et SIEM, Wi-Fi avanc&eacute;, virtualisation et conteneurs, pilotage de projet.</p>
       </div>
     </div>
 
-    <div class="cv-block" style="margin-top:1.75rem;">
-      <h3 style="font-family:var(--fh);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);border-bottom:1px solid var(--bd);padding-bottom:.4rem;margin-bottom:.9rem;">Exp&eacute;rience professionnelle</h3>
+    <div class="cv-block u-cv-11">
+      <h3 class="u-cv-10">Exp&eacute;rience professionnelle</h3>
       <div class="exp-item">
         <div class="exp-date">Avril &mdash; Juin 2026 (9 semaines)</div>
         <h4>Stagiaire &mdash; Service informatique</h4>
         <div class="exp-sub">Mairie de Bruay-la-Buissi&egrave;re &middot; Direction des Syst&egrave;mes d&rsquo;Information</div>
         <p>Conception et d&eacute;ploiement d&rsquo;un testbed s&eacute;curis&eacute; pour la t&eacute;l&eacute;maintenance. Configuration du pare-feu Stormshield SN210. D&eacute;ploiement de services via Docker. Interventions terrain (brassage de baies, installation de bornes Wi-Fi).</p>
-        <div class="tag-row" style="margin-top:.5rem;">
+        <div class="tag-row u-cv-12">
           <span class="tag">Stormshield SN210</span><span class="tag">Windows Server 2022</span><span class="tag">Docker</span><span class="tag">Remotely</span><span class="tag">VLANs 802.1Q</span>
         </div>
       </div>
     </div>
 
-    <div class="cv-block" style="margin-top:1.75rem;">
-      <h3 style="font-family:var(--fh);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);border-bottom:1px solid var(--bd);padding-bottom:.4rem;margin-bottom:.9rem;">Projets acad&eacute;miques</h3>
+    <div class="cv-block u-cv-11">
+      <h3 class="u-cv-10">Projets acad&eacute;miques</h3>
+      <div class="exp-item">
+        <div class="exp-date">Semestre 5</div>
+        <h4>SA&Eacute; 5.01 &mdash; Cyber-Lab virtuel automatis&eacute;</h4>
+        <p>Plateforme de TP r&eacute;seau et cybers&eacute;curit&eacute; isol&eacute;s par groupe&nbsp;: virtualisation Proxmox (un bridge par TP), pare-feu central OPNsense, supervision Zabbix, acc&egrave;s distant Guacamole, portail web et automatisation du d&eacute;ploiement des TP.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">Semestre 5</div>
+        <h4>Maquette SIEM et sc&eacute;nario d&rsquo;attaque</h4>
+        <p>Wazuh (indexer, manager, dashboard) dans Proxmox imbriqu&eacute;, agents Ubuntu et Windows avec Sysmon, d&eacute;tection r&eacute;seau Suricata avec r&egrave;gles locales, attaque depuis Kali &agrave; documenter dans un write-up reproductible.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">Semestre 5</div>
+        <h4>R5.01 &mdash; Wi-Fi avanc&eacute;</h4>
+        <p>Portail captif pfSense authentifi&eacute; par Active Directory (LDAP) puis RADIUS (NPS)&nbsp;; POC Wi-Fi avec contr&ocirc;leur Cisco C9130/C9120, VLANs, SSID IoT, invit&eacute; et 802.1X.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">Semestre 5</div>
+        <h4>Kubernetes &mdash; TD1 et Mission 02</h4>
+        <p>D&eacute;ploiement d&rsquo;un site Nginx en deux r&eacute;plicas sur un cluster KIND (ConfigMap, Secret, Service NodePort) et &eacute;tude de la mont&eacute;e en charge d&rsquo;un site (autoscaling).</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">Semestre 5</div>
+        <h4>SA&Eacute; 5.02 &mdash; Dossier d&rsquo;exploitation sous Git</h4>
+        <p>Configurations Cisco versionn&eacute;es sur GitLab (tags v1 et v2), documentation d&rsquo;adressage et d&rsquo;exploitation, travail en trin&ocirc;me.</p>
+      </div>
       <div class="exp-item">
         <div class="exp-date">Semestres 3 &amp; 4</div>
         <h4>SAE 4.Cyber.01 &mdash; S&eacute;curiser un syst&egrave;me d&rsquo;information</h4>
